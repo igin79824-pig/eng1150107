@@ -1,0 +1,2566 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>八年級上學期英語自主學習實驗室｜翰林版 Unit 1–6</title>
+  <style>
+    :root {
+      --bg: #f4f7fb;
+      --surface: #ffffff;
+      --surface-alt: #f0f4fa;
+      --primary: #1e3a8a;
+      --primary-light: #3b82f6;
+      --primary-soft: #dbeafe;
+      --accent: #0d9488;
+      --accent-soft: #ccfbf1;
+      --danger: #dc2626;
+      --danger-soft: #fee2e2;
+      --warning: #d97706;
+      --warning-soft: #fef3c7;
+      --success: #16a34a;
+      --success-soft: #dcfce7;
+      --text: #1e293b;
+      --text-muted: #64748b;
+      --border: #cbd5e1;
+      --shadow: 0 4px 14px rgba(15, 23, 42, 0.06);
+      --radius: 12px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding-bottom: 60px;
+    }
+
+    /* Header */
+    header {
+      background: linear-gradient(135deg, #1e3a8a 0%, #1d4ed8 60%, #0284c7 100%);
+      color: #ffffff;
+      padding: 22px 20px 18px;
+      box-shadow: 0 4px 12px rgba(30, 58, 138, 0.2);
+    }
+
+    .header-inner {
+      max-width: 1140px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .title-group h1 {
+      font-size: 1.45rem;
+      font-weight: 800;
+      letter-spacing: 0.5px;
+    }
+
+    .title-group p {
+      font-size: 0.9rem;
+      opacity: 0.9;
+      margin-top: 3px;
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .stat-pill {
+      background: rgba(255, 255, 255, 0.16);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+    }
+
+    .btn-notebook {
+      background: #f59e0b;
+      color: #1e293b;
+      border: none;
+      padding: 8px 16px;
+      border-radius: 999px;
+      font-weight: 800;
+      font-size: 0.9rem;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.18);
+      transition: transform 0.15s, background 0.15s;
+    }
+
+    .btn-notebook:hover {
+      background: #fbbf24;
+      transform: translateY(-1px);
+    }
+
+    .badge-count {
+      background: #dc2626;
+      color: #fff;
+      padding: 1px 7px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+    }
+
+    /* Container */
+    .container {
+      max-width: 1140px;
+      margin: 20px auto 0;
+      padding: 0 16px;
+    }
+
+    /* Layer 1: Unit Navigation */
+    .layer1-label {
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      margin-bottom: 6px;
+    }
+
+    .unit-nav {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(155px, 1fr));
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+
+    .unit-btn {
+      background: var(--surface);
+      border: 2px solid var(--border);
+      border-radius: var(--radius);
+      padding: 10px 12px;
+      text-align: left;
+      cursor: pointer;
+      transition: all 0.18s ease;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+    }
+
+    .unit-btn:hover {
+      border-color: var(--primary-light);
+      transform: translateY(-1px);
+    }
+
+    .unit-btn.active {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #ffffff;
+      box-shadow: 0 6px 14px rgba(30, 58, 138, 0.22);
+    }
+
+    .unit-btn .u-tag {
+      font-size: 0.75rem;
+      font-weight: 700;
+      opacity: 0.8;
+      display: block;
+    }
+
+    .unit-btn .u-title {
+      font-size: 0.92rem;
+      font-weight: 700;
+      display: block;
+      margin-top: 2px;
+      line-height: 1.3;
+    }
+
+    /* Unit Banner */
+    .unit-banner {
+      background: var(--surface);
+      border-left: 6px solid var(--primary);
+      border-radius: var(--radius);
+      padding: 16px 20px;
+      margin-bottom: 16px;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .unit-banner h2 {
+      font-size: 1.25rem;
+      color: var(--primary);
+    }
+
+    .unit-banner .meta-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .meta-tag {
+      background: var(--primary-soft);
+      color: var(--primary);
+      padding: 4px 10px;
+      border-radius: 6px;
+      font-size: 0.82rem;
+      font-weight: 700;
+    }
+
+    .meta-tag.issue {
+      background: var(--accent-soft);
+      color: #0f766e;
+    }
+
+    /* Layer 2: Six Function Tabs */
+    .tab-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      background: var(--surface);
+      padding: 10px;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      margin-bottom: 18px;
+    }
+
+    .tab-btn {
+      flex: 1 1 140px;
+      background: var(--surface-alt);
+      border: 1px solid transparent;
+      color: var(--text);
+      padding: 10px 12px;
+      border-radius: 8px;
+      font-size: 0.92rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.15s;
+      text-align: center;
+    }
+
+    .tab-btn:hover {
+      background: #e2e8f0;
+    }
+
+    .tab-btn.active {
+      background: var(--primary-light);
+      color: #ffffff;
+      box-shadow: 0 3px 8px rgba(59, 130, 246, 0.3);
+    }
+
+    /* Main Panel */
+    .panel {
+      background: var(--surface);
+      border-radius: var(--radius);
+      padding: 24px;
+      box-shadow: var(--shadow);
+      min-height: 380px;
+    }
+
+    .section-title {
+      font-size: 1.15rem;
+      font-weight: 800;
+      color: var(--primary);
+      margin-bottom: 14px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid var(--primary-soft);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    /* Tab 1: Key Points */
+    .kp-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 16px;
+      margin-bottom: 20px;
+    }
+
+    .kp-card {
+      background: var(--surface-alt);
+      border: 1px solid #dbeafe;
+      border-radius: 10px;
+      padding: 16px;
+    }
+
+    .kp-card h4 {
+      color: var(--primary);
+      font-size: 1rem;
+      margin-bottom: 8px;
+    }
+
+    .kp-card ul {
+      padding-left: 18px;
+      font-size: 0.93rem;
+    }
+
+    .kp-card li {
+      margin-bottom: 6px;
+    }
+
+    .en-highlight {
+      font-family: "Segoe UI", Roboto, sans-serif;
+      font-weight: 700;
+      color: #1d4ed8;
+      background: #eff6ff;
+      padding: 1px 5px;
+      border-radius: 4px;
+    }
+
+    .dialogue-box {
+      background: #fffbeb;
+      border: 1px solid #fde68a;
+      border-radius: 10px;
+      padding: 16px;
+    }
+
+    .dialogue-box h4 {
+      color: #92400e;
+      margin-bottom: 10px;
+    }
+
+    .dialogue-line {
+      margin-bottom: 8px;
+      font-size: 0.94rem;
+    }
+
+    .speaker {
+      font-weight: 800;
+      color: #b45309;
+      margin-right: 6px;
+    }
+
+    /* Tab 2: Misconceptions & SVG */
+    .svg-container {
+      background: #0f172a;
+      color: #f8fafc;
+      border-radius: 12px;
+      padding: 16px;
+      margin-bottom: 20px;
+      text-align: center;
+      border: 2px solid #334155;
+    }
+
+    .svg-caption {
+      font-size: 0.86rem;
+      color: #cbd5e1;
+      margin-top: 8px;
+    }
+
+    .myth-pair {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+      margin-bottom: 14px;
+    }
+
+    @media (max-width: 700px) {
+      .myth-pair {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .myth-box {
+      background: var(--danger-soft);
+      border-left: 5px solid var(--danger);
+      padding: 14px;
+      border-radius: 8px;
+    }
+
+    .truth-box {
+      background: var(--success-soft);
+      border-left: 5px solid var(--success);
+      padding: 14px;
+      border-radius: 8px;
+    }
+
+    .box-label {
+      font-weight: 800;
+      font-size: 0.9rem;
+      margin-bottom: 6px;
+      display: block;
+    }
+
+    /* Tab 3: Life Examples */
+    .life-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 16px;
+    }
+
+    .life-card {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 16px;
+      background: #ffffff;
+    }
+
+    .life-card .tag {
+      display: inline-block;
+      background: var(--accent-soft);
+      color: #0f766e;
+      font-size: 0.78rem;
+      font-weight: 800;
+      padding: 2px 8px;
+      border-radius: 4px;
+      margin-bottom: 6px;
+    }
+
+    .life-card h4 {
+      font-size: 1rem;
+      margin-bottom: 6px;
+      color: var(--text);
+    }
+
+    /* Tab 4: Common Traps */
+    .trap-card {
+      border: 1px solid #fed7aa;
+      background: #fff7ed;
+      border-radius: 10px;
+      padding: 16px;
+      margin-bottom: 14px;
+    }
+
+    .trap-card h4 {
+      color: #c2410c;
+      margin-bottom: 6px;
+      font-size: 1rem;
+    }
+
+    .key-rule {
+      background: #ffffff;
+      border: 1px dashed #fb923c;
+      padding: 8px 12px;
+      border-radius: 6px;
+      margin-top: 8px;
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: #9a3412;
+    }
+
+    /* Tab 5: Quiz & Layer 3 */
+    .subconcept-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 18px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .sub-btn {
+      background: var(--surface-alt);
+      border: 1.5px solid var(--border);
+      padding: 7px 14px;
+      border-radius: 999px;
+      font-size: 0.88rem;
+      font-weight: 700;
+      cursor: pointer;
+      color: var(--text);
+      transition: all 0.15s;
+    }
+
+    .sub-btn:hover {
+      border-color: var(--primary-light);
+    }
+
+    .sub-btn.active {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #ffffff;
+    }
+
+    .quiz-item {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 16px;
+      margin-bottom: 16px;
+      background: #ffffff;
+    }
+
+    .quiz-q-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+
+    .quiz-q-text {
+      font-weight: 700;
+      font-size: 1rem;
+    }
+
+    .quiz-sub-tag {
+      font-size: 0.75rem;
+      background: var(--primary-soft);
+      color: var(--primary);
+      padding: 2px 8px;
+      border-radius: 4px;
+      white-space: nowrap;
+      font-weight: 700;
+    }
+
+    .options-list {
+      display: grid;
+      gap: 8px;
+    }
+
+    .option-label {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 10px 12px;
+      border: 1.5px solid #e2e8f0;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background 0.12s, border-color 0.12s;
+      font-size: 0.94rem;
+    }
+
+    .option-label:hover {
+      background: #f8fafc;
+      border-color: #94a3b8;
+    }
+
+    .option-label.correct-opt {
+      background: var(--success-soft);
+      border-color: var(--success);
+      font-weight: 700;
+    }
+
+    .option-label.wrong-opt {
+      background: var(--danger-soft);
+      border-color: var(--danger);
+    }
+
+    .quiz-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: center;
+      margin-top: 16px;
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: #ffffff;
+      border: none;
+      padding: 11px 22px;
+      border-radius: 8px;
+      font-size: 0.96rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background 0.15s;
+    }
+
+    .btn-primary:hover {
+      background: #1d4ed8;
+    }
+
+    .btn-secondary {
+      background: #e2e8f0;
+      color: var(--text);
+      border: none;
+      padding: 10px 18px;
+      border-radius: 8px;
+      font-size: 0.9rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .btn-secondary:hover {
+      background: #cbd5e1;
+    }
+
+    .score-banner {
+      background: var(--primary-soft);
+      border: 1px solid #93c5fd;
+      color: var(--primary);
+      padding: 14px 18px;
+      border-radius: 10px;
+      margin-top: 18px;
+      font-weight: 800;
+      font-size: 1.05rem;
+    }
+
+    /* Diagnosis Room */
+    .diagnosis-room {
+      margin-top: 22px;
+      border-top: 2px dashed var(--danger);
+      padding-top: 18px;
+    }
+
+    .diagnosis-room h3 {
+      color: var(--danger);
+      margin-bottom: 12px;
+      font-size: 1.1rem;
+    }
+
+    .diag-card {
+      background: #fffafa;
+      border: 1.5px solid #fecaca;
+      border-radius: 10px;
+      padding: 16px;
+      margin-bottom: 14px;
+    }
+
+    .diag-compare {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin: 10px 0;
+      font-size: 0.92rem;
+    }
+
+    .diag-wrong {
+      background: var(--danger-soft);
+      color: #991b1b;
+      padding: 6px 12px;
+      border-radius: 6px;
+      font-weight: 700;
+    }
+
+    .diag-right {
+      background: var(--success-soft);
+      color: #166534;
+      padding: 6px 12px;
+      border-radius: 6px;
+      font-weight: 700;
+    }
+
+    .diag-quick {
+      background: #fef9c3;
+      border-left: 4px solid #eab308;
+      padding: 8px 12px;
+      border-radius: 6px;
+      margin-bottom: 8px;
+      font-size: 0.92rem;
+    }
+
+    .diag-detail {
+      background: #f1f5f9;
+      border-left: 4px solid #475569;
+      padding: 10px 12px;
+      border-radius: 6px;
+      font-size: 0.9rem;
+      color: #334155;
+    }
+
+    /* Tab 6: Videos */
+    .video-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 16px;
+    }
+
+    .video-card {
+      border: 1.5px solid var(--border);
+      border-radius: 10px;
+      padding: 16px;
+      background: #ffffff;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .video-card.watched {
+      border-color: var(--success);
+      background: #f0fdf4;
+    }
+
+    .channel-tag {
+      display: inline-block;
+      background: #fee2e2;
+      color: #b91c1c;
+      font-size: 0.78rem;
+      font-weight: 800;
+      padding: 2px 8px;
+      border-radius: 4px;
+      margin-bottom: 6px;
+    }
+
+    .think-box {
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      padding: 10px;
+      border-radius: 8px;
+      font-size: 0.88rem;
+    }
+
+    .video-footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      padding-top: 8px;
+      border-top: 1px solid #e2e8f0;
+    }
+
+    .btn-yt {
+      background: #dc2626;
+      color: #ffffff;
+      text-decoration: none;
+      padding: 7px 13px;
+      border-radius: 6px;
+      font-size: 0.85rem;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .btn-yt:hover {
+      background: #b91c1c;
+    }
+
+    .watch-check {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.86rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    /* Global Wrong Notebook Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.6);
+      display: none;
+      justify-content: center;
+      align-items: flex-start;
+      padding: 30px 14px;
+      overflow-y: auto;
+      z-index: 1000;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal-content {
+      background: #ffffff;
+      width: 100%;
+      max-width: 860px;
+      border-radius: 14px;
+      padding: 24px;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.25);
+    }
+
+    .modal-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 2px solid #e2e8f0;
+      padding-bottom: 12px;
+      margin-bottom: 16px;
+    }
+
+    .close-btn {
+      background: #e2e8f0;
+      border: none;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      font-size: 1.1rem;
+      font-weight: 800;
+      cursor: pointer;
+    }
+
+    .nb-card {
+      border: 1px solid #cbd5e1;
+      border-radius: 10px;
+      padding: 15px;
+      margin-bottom: 12px;
+      background: #f8fafc;
+    }
+
+    .nb-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+
+    .nb-actions {
+      display: flex;
+      gap: 8px;
+      margin-top: 10px;
+    }
+
+    .btn-retry-sub {
+      background: var(--primary);
+      color: #fff;
+      border: none;
+      padding: 6px 12px;
+      border-radius: 6px;
+      font-size: 0.84rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .btn-remove-nb {
+      background: #e2e8f0;
+      color: #334155;
+      border: none;
+      padding: 6px 12px;
+      border-radius: 6px;
+      font-size: 0.84rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="header-inner">
+    <div class="title-group">
+      <h1>📘 八年級上學期英語自主學習實驗室（翰林版）</h1>
+      <p>聖功女中 115 學年度第一學期｜Unit 1 ～ Unit 6 暨三次段考核心素養與文法診斷系統</p>
+    </div>
+    <div class="header-actions">
+      <div class="stat-pill" id="progressSummary">已完成題數：0｜影片進度：0/12</div>
+      <button class="btn-notebook" onclick="openNotebook()">
+        📓 全局錯題本 <span class="badge-count" id="nbCountBadge">0</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="container">
+  <!-- 第一層：單元導覽列 -->
+  <div class="layer1-label">第一層：單元與段考主題導覽（Unit 1 – Unit 6 & 跨科議題）</div>
+  <nav class="unit-nav" id="unitNav"></nav>
+
+  <!-- 單元資訊橫幅 -->
+  <div class="unit-banner" id="unitBanner"></div>
+
+  <!-- 第二層：六大功能分頁 -->
+  <div class="tab-bar" id="tabBar">
+    <button class="tab-btn active" data-tab="keypoints" onclick="switchTab('keypoints')">1. 學習重點</button>
+    <button class="tab-btn" data-tab="misconceptions" onclick="switchTab('misconceptions')">2. 迷思概念圖象說明</button>
+    <button class="tab-btn" data-tab="life" onclick="switchTab('life')">3. 生活例子</button>
+    <button class="tab-btn" data-tab="traps" onclick="switchTab('traps')">4. 易錯類型</button>
+    <button class="tab-btn" data-tab="quiz" onclick="switchTab('quiz')">5. 概念檢核題</button>
+    <button class="tab-btn" data-tab="videos" onclick="switchTab('videos')">6. 相關教學影片</button>
+  </div>
+
+  <!-- 主內容顯示區 -->
+  <main class="panel" id="mainPanel"></main>
+</div>
+
+<!-- 全局錯題本 Modal -->
+<div class="modal-backdrop" id="nbModal">
+  <div class="modal-content">
+    <div class="modal-header">
+      <h2>📓 全局錯題本與弱點追蹤</h2>
+      <button class="close-btn" onclick="closeNotebook()">✕</button>
+    </div>
+    <div id="nbBody"></div>
+  </div>
+</div>
+
+<script>
+/* ==========================================================================
+   課程資料庫：依據「115學年度第一學期八年級英文領域學習課程計畫（翰林版）」設計
+   ========================================================================== */
+const CURRICULUM_DATA = [
+  {
+    id: "u1",
+    code: "Unit 1",
+    shortTitle: "季節與天氣｜授與動詞",
+    fullTitle: "Unit 1 How Was the Weather in Australia?",
+    examTag: "第一次段考範圍（第1～3週）",
+    issueTag: "跨文化視野・季節氣候",
+    keypoints: [
+      {
+        title: "1-1 詢問與描述天氣（名詞 vs. 形容詞 vs. 動詞）",
+        items: [
+          "詢問天氣兩大句型：<span class='en-highlight'>How is the weather...?</span> = <span class='en-highlight'>What is the weather like...?</span>（注意：How 句型不加 like；What 句型必加 like）。",
+          "天氣形容詞：<span class='en-highlight'>sunny, rainy, cloudy, windy, snowy, wet, dry</span>，搭配 <span class='en-highlight'>It is + 形容詞</span>。",
+          "天氣動詞（rain / snow）：<span class='en-highlight'>It rains / snows a lot in Taipei.</span>（注意 rain/snow 當動詞時，主詞為 It，不可寫成 It is rain.）。",
+          "天氣名詞（rain / snow）：<span class='en-highlight'>We have a lot of rain / snow here.</span> 或 <span class='en-highlight'>There is a lot of rain.</span>"
+        ]
+      },
+      {
+        title: "1-2 授與動詞（雙賓動詞）與介系詞搭配",
+        items: [
+          "基本句型：<span class='en-highlight'>主詞 + 授與動詞 + 人（間接受詞）+ 物（直接受詞）</span>。",
+          "物放前面須加介系詞：<span class='en-highlight'>主詞 + 授與動詞 + 物 + 介系詞 (to / for / of) + 人</span>。",
+          "搭配 <b>to</b>（表方向傳遞）：<span class='en-highlight'>give, send, show, tell, write, lend, sell, teach</span>。",
+          "搭配 <b>for</b>（表代勞心意）：<span class='en-highlight'>buy, make, cook, get, prepare</span>。",
+          "代名詞位置鐵律：當「物」是代名詞 <span class='en-highlight'>it / them</span> 時，<strong>只能</strong>放動詞後並加介系詞（例：<span class='en-highlight'>Give it to me.</span>，不可說 Give me it.）。"
+        ]
+      }
+    ],
+    dialogue: [
+      { speaker: "Leo", text: "How was the weather in Sydney last month? Was it hot?" },
+      { speaker: "Mia", text: "No, it wasn't. Australia is in the southern hemisphere, so it was winter there! It was cold and windy, and it rained a lot." },
+      { speaker: "Leo", text: "Did you buy any gifts for your family?" },
+      { speaker: "Mia", text: "Yes! I bought a cute koala doll for my sister, and I can show it to you tomorrow." }
+    ],
+    svgTitle: "授與動詞語序轉換與代名詞鐵律圖解",
+    svgCaption: "高對比結構圖：左為「人前物後（無介系詞）」，右為「物前人後（必加 to / for）」及 it/them 限制。",
+    svgContent: `
+      <svg viewBox="0 0 760 220" width="100%" height="220" xmlns="http://www.w3.org/2000/svg">
+        <rect x="10" y="10" width="740" height="200" rx="12" fill="#1e293b" stroke="#475569" stroke-width="2"/>
+        <!-- Left Box -->
+        <rect x="30" y="30" width="320" height="75" rx="8" fill="#0f172a" stroke="#38bdf8" stroke-width="2"/>
+        <text x="190" y="56" fill="#38bdf8" font-size="15" font-weight="bold" text-anchor="middle">句型 A：人前物後（不加介系詞）</text>
+        <text x="190" y="84" fill="#f8fafc" font-size="16" font-weight="bold" text-anchor="middle">Mom bought [me] [a coat].</text>
+        <!-- Arrow -->
+        <path d="M 360 68 L 400 68" stroke="#fbbf24" stroke-width="3" marker-end="url(#arrow1)"/>
+        <defs>
+          <marker id="arrow1" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+            <path d="M 0 1 L 10 5 L 0 9 z" fill="#fbbf24"/>
+          </marker>
+        </defs>
+        <!-- Right Box -->
+        <rect x="410" y="30" width="320" height="75" rx="8" fill="#0f172a" stroke="#34d399" stroke-width="2"/>
+        <text x="570" y="56" fill="#34d399" font-size="15" font-weight="bold" text-anchor="middle">句型 B：物前人後（必加 to / for）</text>
+        <text x="570" y="84" fill="#f8fafc" font-size="16" font-weight="bold" text-anchor="middle">Mom bought [a coat] FOR [me].</text>
+        <!-- Bottom Rule -->
+        <rect x="30" y="125" width="700" height="65" rx="8" fill="#450a0a" stroke="#f87171" stroke-width="2"/>
+        <text x="380" y="150" fill="#fca5a5" font-size="15" font-weight="bold" text-anchor="middle">⚠️ 代名詞 it / them 唯一位置鐵律</text>
+        <text x="380" y="176" fill="#ffffff" font-size="15" text-anchor="middle">✅ Mom bought IT for me.      ❌ Mom bought me it.（絕對錯誤！）</text>
+      </svg>
+    `,
+    misconceptions: [
+      {
+        myth: "詢問天氣時寫成：How was the weather like yesterday? 或 What was the weather yesterday?",
+        truth: "How 問「如何」，本身已含狀態，不可加 like；What 問「像什麼」，必須加介系詞 like（What was the weather like?）。"
+      },
+      {
+        myth: "看到「昨天下大雨」直譯成：It was rain heavily yesterday.",
+        truth: "rain 當動詞時直接加 -ed（It rained heavily.）；若用 be 動詞，後方須接形容詞（It was rainy.）。"
+      }
+    ],
+    lifeExamples: [
+      {
+        tag: "南北半球季節反轉",
+        title: "7 月去澳洲雪梨滑雪，12 月在墨爾本過聖誕海灘派對",
+        desc: "澳洲位於南半球，季節與臺灣完全相反。臺灣放暑假（7～8月）時，澳洲正值冬季（winter），天氣寒冷（cold and snowy）；跨年時澳洲則是炎熱的夏天（hot and sunny）。"
+      },
+      {
+        tag: "社群貼文與送禮溝通",
+        title: "在 Instagram 分享旅遊伴手禮",
+        desc: "在國外買明信片或紀念品時，常用「I sent a postcard to my best friend.」或「I bought a keychain for you.」精準表達心意與物品流向。"
+      }
+    ],
+    traps: [
+      {
+        title: "陷阱一：介系詞 to 與 for 搞混",
+        desc: "段考常將 buy / make / cook 故意搭配 to 誘答。",
+        rule: "口訣：物品從我手裡「傳遞過去」用 to（give, send, show, lend）；為對方「花心思準備或購買」用 for（buy, make, cook, get）。"
+      },
+      {
+        title: "陷阱二：rain / snow 的詞性與不可數名詞陷阱",
+        desc: "選項同時出現 a lot of rain、many rains、rained a lot。",
+        rule: "rain 與 snow 當名詞時為「不可數名詞」，不可加 s 也不可用 many 修飾，只能用 a lot of / much / heavy rain。"
+      }
+    ],
+    subconcepts: [
+      { id: "u1_s1", name: "1-1 天氣問答與詞性" },
+      { id: "u1_s2", name: "1-2 授與動詞 to / for" },
+      { id: "u1_s3", name: "1-3 代名詞受詞位置" }
+    ],
+    questions: [
+      {
+        id: "u1_q1",
+        sub: "u1_s1",
+        q: "______ was the weather ______ in Taipei last weekend? — It was wet and cold.",
+        options: ["How; like", "What; like", "How; X", "What; X"],
+        ans: 1,
+        quick: "句尾有介系詞 like 時，疑問詞必須用 What！",
+        detail: "詢問天氣的兩大對等句型為「How was the weather...?」與「What was the weather like...?」。題目後半已有 like，因此句首疑問詞只能選 What。"
+      },
+      {
+        id: "u1_q2",
+        sub: "u1_s1",
+        q: "There ______ a lot of ______ in Keelung in winter.",
+        options: ["is; rain", "are; rains", "is; rainy", "has; rain"],
+        ans: 0,
+        quick: "There is + 不可數名詞（rain 不可數，且不可用 There has）。",
+        detail: "1. 表「某地有某物」要用 There be 句型，不可用 There have/has。2. rain 當名詞為不可數名詞，故 be 動詞用單數 is，且名詞不加 s。"
+      },
+      {
+        id: "u1_q3",
+        sub: "u1_s2",
+        q: "Uncle John ______ a nice watch ______ me on my birthday.",
+        options: ["bought; to", "gave; for", "sent; to", "made; to"],
+        ans: 2,
+        quick: "send（寄送）搭配介系詞 to；buy / make 則搭配 for。",
+        detail: "檢視各選項動詞與介系詞搭配：buy + 物 + for + 人；give + 物 + to + 人；send + 物 + to + 人（正確）；make + 物 + for + 人。"
+      },
+      {
+        id: "u1_q4",
+        sub: "u1_s2",
+        q: "Could you please ______ the salt ______ me? I can't reach it.",
+        options: ["pass; for", "pass; to", "buy; to", "cook; to"],
+        ans: 1,
+        quick: "pass（傳遞）具有方向性，物在人前時須加介系詞 to。",
+        detail: "pass（傳遞）屬於將物品從一方傳給另一方的授與動詞，句型為 pass + 物 + to + 人。"
+      },
+      {
+        id: "u1_q5",
+        sub: "u1_s3",
+        q: "The comic book is very interesting. Please lend ______.",
+        options: ["me it", "it me", "it to me", "to me it"],
+        ans: 2,
+        quick: "直接受詞為代名詞 it 時，只能放在動詞後並加介系詞（lend it to me）。",
+        detail: "授與動詞的雙賓語中，只要「物（直接受詞）」是人稱代名詞 it 或 them，就絕對不能放在「人」的後面，必須採用「動詞 + it/them + 介系詞 + 人」的語序。"
+      },
+      {
+        id: "u1_q6",
+        sub: "u1_s3",
+        q: "These cookies are delicious. Did your mom make ______?",
+        options: ["them for you", "you them", "them to you", "for you them"],
+        ans: 0,
+        quick: "cookies 為複數代名詞 them，且 make 搭配介系詞 for。",
+        detail: "先行詞 cookies 為複數，用代名詞 them 代替；代名詞必須緊接在動詞 make 之後，且 make 表「為某人製作」，介系詞用 for，故選 them for you。"
+      }
+    ],
+    videos: [
+      {
+        title: "國中英語文法｜詢問天氣句型與 rain / snow 詞性全解析",
+        channel: "YouTube 英語教學精選頻道（搜尋直達）",
+        query: "國中英文 天氣句型 How What like rain snow 詞性",
+        think: "觀看前思考：為什麼「昨天下雪」可以說 It snowed yesterday. 也可以說 It was snowy yesterday.，但不能說 It was snow yesterday.？"
+      },
+      {
+        title: "授與動詞（雙賓動詞）to 與 for 完整分類與代名詞位置",
+        channel: "YouTube 國中文法名師解析（搜尋直達）",
+        query: "國中英文 授與動詞 雙賓動詞 to for it them",
+        think: "觀看前思考：如果把 Give me the book. 的 the book 換成 it，句子為什麼必須改寫？"
+      }
+    ]
+  },
+  {
+    id: "u2",
+    code: "Unit 2",
+    shortTitle: "社團活動｜過去式與時間連接詞",
+    fullTitle: "Unit 2 You Can Learn About Game Design After You Join the Club",
+    examTag: "第一次段考範圍（第4～6週）",
+    issueTag: "性別平等教育・多元社團參與",
+    keypoints: [
+      {
+        title: "2-1 過去簡單式（規則與不規則動詞變化）",
+        items: [
+          "使用時機：表示「過去某特定時間」發生的動作或狀態（常見時間副詞：<span class='en-highlight'>yesterday, last night, two days ago, in 2024, before</span>）。",
+          "規則變化：字尾加 <span class='en-highlight'>-ed</span>（如 joined, played）；字尾有 e 加 <span class='en-highlight'>-d</span>（liked）；子音+y 去 y 加 <span class='en-highlight'>-ied</span>（studied）；短母音+單子音重複字尾加 <span class='en-highlight'>-ed</span>（stopped, planned）。",
+          "常見不規則變化：<span class='en-highlight'>go → went, see → saw, write → wrote, take → took, buy → bought, read → read (發音 /rɛd/)</span>。",
+          "否定與疑問句：一般動詞借用助動詞 <span class='en-highlight'>did / didn't</span>，後方動詞<strong>務必還原為原形</strong>！"
+        ]
+      },
+      {
+        title: "2-2 時間連接詞 when / before / after 與所有格代名詞",
+        items: [
+          "連接詞位置：<span class='en-highlight'>When / Before / After + 子句1 , 子句2.</span>（連接詞在句首時，兩子句間<strong>要加逗號</strong>）；<span class='en-highlight'>子句2 + when / before / after + 子句1.</span>（連接詞在句中時，<strong>不加逗號</strong>）。",
+          "時態呼應：兩件事皆發生在過去時，前後子句皆用<strong>過去式</strong>；若表一般事實或習慣，前後皆用<strong>現在式</strong>。",
+          "所有格代名詞 = 所有格 + 名詞（避免重複）：<span class='en-highlight'>mine, yours, his, hers, ours, theirs</span>（例：<span class='en-highlight'>Whose robot is this? It's mine (= my robot).</span>）。"
+        ]
+      }
+    ],
+    dialogue: [
+      { speaker: "Sam", text: "Whose controller is this on the desk? Is it yours?" },
+      { speaker: "Tina", text: "No, it's not mine. I think it's Kevin's. He joined the Game Design Club last week." },
+      { speaker: "Sam", text: "Cool! Before I joined the club, I didn't know anything about coding." },
+      { speaker: "Tina", text: "Me neither! Anyone can learn game design after they practice step by step." }
+    ],
+    svgTitle: "時間連接詞 when / before / after 時序軸與逗號規則",
+    svgCaption: "高對比時間軸：清楚區分動作先後順序（Action 1 → Action 2）與標點符號位置。",
+    svgContent: `
+      <svg viewBox="0 0 760 220" width="100%" height="220" xmlns="http://www.w3.org/2000/svg">
+        <rect x="10" y="10" width="740" height="200" rx="12" fill="#1e293b" stroke="#475569" stroke-width="2"/>
+        <!-- Timeline -->
+        <line x1="60" y1="75" x2="700" y2="75" stroke="#94a3b8" stroke-width="4"/>
+        <circle cx="210" cy="75" r="12" fill="#38bdf8"/>
+        <text x="210" y="45" fill="#38bdf8" font-size="14" font-weight="bold" text-anchor="middle">動作 1（先發生）</text>
+        <text x="210" y="108" fill="#f8fafc" font-size="14" text-anchor="middle">joined the club（加入社團）</text>
+
+        <circle cx="530" cy="75" r="12" fill="#34d399"/>
+        <text x="530" y="45" fill="#34d399" font-size="14" font-weight="bold" text-anchor="middle">動作 2（後發生）</text>
+        <text x="530" y="108" fill="#f8fafc" font-size="14" text-anchor="middle">learned coding（學會寫程式）</text>
+
+        <!-- Sentence Boxes -->
+        <rect x="30" y="130" width="340" height="65" rx="8" fill="#0f172a" stroke="#fbbf24" stroke-width="2"/>
+        <text x="200" y="155" fill="#fbbf24" font-size="14" font-weight="bold" text-anchor="middle">連接詞在句首（中間必有逗號 , ）</text>
+        <text x="200" y="180" fill="#ffffff" font-size="13.5" text-anchor="middle">After I joined the club, I learned coding.</text>
+
+        <rect x="390" y="130" width="340" height="65" rx="8" fill="#0f172a" stroke="#a78bfa" stroke-width="2"/>
+        <text x="560" y="155" fill="#a78bfa" font-size="14" font-weight="bold" text-anchor="middle">連接詞在句中（中間不加逗號）</text>
+        <text x="560" y="180" fill="#ffffff" font-size="13.5" text-anchor="middle">I learned coding after I joined the club.</text>
+      </svg>
+    `,
+    misconceptions: [
+      {
+        myth: "所有格代名詞後面又加上名詞，例如：This is mine book. 或 That is hers bag.",
+        truth: "所有格代名詞本身已經包含名詞了！後方絕對不能再接名詞。要說 This is my book. 或 This book is mine."
+      },
+      {
+        myth: "before / after 翻譯成中文時搞反動作先後，把「我刷牙後就去睡覺」寫成 Before I brushed my teeth, I went to bed.",
+        truth: "before/after 緊跟在後面的子句才是基準點！「After I brushed my teeth（在我刷牙之後）, I went to bed.」才是先刷牙、後睡覺。"
+      }
+    ],
+    lifeExamples: [
+      {
+        tag: "打破性別刻板印象",
+        title: "社團選擇不分性別：女生也能主導遊戲設計與機器人社",
+        desc: "在學校選社團時，無論男生或女生都能加入程式設計社（Game Design Club）或熱舞社。表達經驗時可說：「Before I joined the robotics club, I thought coding was hard.」"
+      },
+      {
+        tag: "失物招領對話",
+        title: "在教室撿到水壺或外套時確認失主",
+        desc: "詢問「Whose jacket is this?」時，回答「It's hers.」（是她的）比重複說「It's her jacket.」更自然道地。"
+      }
+    ],
+    traps: [
+      {
+        title: "陷阱一：didn't 或 Did 後面忘記還原動詞原形",
+        desc: "看到過去時間 yesterday，就在 didn't 後面習慣性選了過去式動詞。",
+        rule: "助動詞 did / didn't 就像照妖鏡，只要它出現，後面的主要動詞立刻變回原形（Did you go...? / I didn't buy...）。"
+      },
+      {
+        title: "陷阱二：雙重所有格（a friend of mine）",
+        desc: "題目出現 He is a friend of ______. 選項有 me / my / mine。",
+        rule: "「名詞 + of + 所有格代名詞」表示「……的其中之一」，a friend of mine = one of my friends，不可用 me 或 my。"
+      }
+    ],
+    subconcepts: [
+      { id: "u2_s1", name: "2-1 過去式動詞與助動詞" },
+      { id: "u2_s2", name: "2-2 when / before / after" },
+      { id: "u2_s3", name: "2-3 所有格代名詞" }
+    ],
+    questions: [
+      {
+        id: "u2_q1",
+        sub: "u2_s1",
+        q: "A: ______ your brother ______ the guitar at the party last night? B: Yes, he did.",
+        options: ["Did; played", "Did; play", "Was; play", "Does; play"],
+        ans: 1,
+        quick: "last night 為過去時間，一般動詞疑問句用 Did + 主詞 + 原形動詞。",
+        detail: "句中有一般動詞 play 且時間為 last night，疑問句須借用過去式助動詞 Did，後方的動詞必須還原為原形 play。"
+      },
+      {
+        id: "u2_q2",
+        sub: "u2_s1",
+        q: "Amy ______ a great book about AI yesterday, and she ______ it to me this morning.",
+        options: ["read; lent", "readed; lended", "reads; lends", "read; lend"],
+        ans: 0,
+        quick: "read 的過去式拼法不變（read），lend 的過去式為不規則變化 lent。",
+        detail: "yesterday 和 this morning 皆表示過去時間。read 的三態同形（read-read-read）；lend 的過去式為 lent。"
+      },
+      {
+        id: "u2_q3",
+        sub: "u2_s2",
+        q: "Eric always washes his hands ______ he eats dinner.",
+        options: ["after", "before", "when", "so"],
+        ans: 1,
+        quick: "常理判斷：先洗手（washes hands），再吃晚餐（eats dinner），故在吃晚餐「之前」洗手。",
+        detail: "吃晚餐前洗手符合衛生習慣與語意邏輯：Eric washes his hands（動作1）before he eats dinner（動作2）。"
+      },
+      {
+        id: "u2_q4",
+        sub: "u2_s2",
+        q: "______ the bell rang, all the students ran into the classroom.",
+        options: ["When", "Before", "And", "But"],
+        ans: 0,
+        quick: "「當鐘聲響起時」，所有學生跑進教室，表時間點用 When。",
+        detail: "When 引導時間副詞子句，表示「當……的時候」，連接兩個過去同時或緊接發生的動作，且置於句首時兩子句間有逗號。"
+      },
+      {
+        id: "u2_q5",
+        sub: "u2_s3",
+        q: "My smartphone is old, but ______ is brand new.",
+        options: ["your", "you", "yours", "yourself"],
+        ans: 2,
+        quick: "空格後沒有名詞，需用所有格代名詞 yours（= your smartphone）。",
+        detail: "前半句為 My smartphone，後半句為了避免重複 smartphone，直接以所有格代名詞 yours 代替 your smartphone。"
+      },
+      {
+        id: "u2_q6",
+        sub: "u2_s3",
+        q: "Look at the two bikes over there. The blue one is ______, and the red one is ______. ",
+        options: ["my; her", "mine; hers", "mine; her", "my; hers"],
+        ans: 1,
+        quick: "兩格後方皆無名詞，皆須填入所有格代名詞（mine 與 hers）。",
+        detail: "my 與 her 是所有格，後面必須接名詞；mine（= my bike）與 hers（= her bike）是所有格代名詞，可單獨當主詞補語。"
+      }
+    ],
+    videos: [
+      {
+        title: "八年級英文｜過去簡單式規則與不規則動詞變化總整理",
+        channel: "YouTube 國中英語基礎教學（搜尋直達）",
+        query: "國中英文 過去簡單式 不規則動詞變化",
+        think: "觀看前思考：為什麼 read 的過去式拼法跟原形一模一樣，但念法卻不同？"
+      },
+      {
+        title: "時間連接詞 when / before / after 與所有格代名詞攻略",
+        channel: "YouTube 英語文法重點突破（搜尋直達）",
+        query: "國中英文 when before after 所有格代名詞 mine yours",
+        think: "觀看前思考：my, me, mine 這三個字在句子中的位置有什麼不同？"
+      }
+    ]
+  },
+  {
+    id: "u3",
+    code: "Unit 3",
+    shortTitle: "家事與時刻｜過去進行式與時間讀法",
+    fullTitle: "Unit 3 Mom Was Doing the Dishes at Half past Twelve",
+    examTag: "第二次段考範圍（第8～10週）",
+    issueTag: "家庭教育・家務分工與關懷",
+    keypoints: [
+      {
+        title: "3-1 過去進行式（was / were + V-ing）",
+        items: [
+          "核心概念：強調「過去某個精確時間點」或「某段時間內」<strong>正在持續進行</strong>的動作。",
+          "句型結構：<span class='en-highlight'>主詞 + was / were + V-ing</span>（I / He / She / It / 單數名詞用 <span class='en-highlight'>was</span>；You / We / They / 複數名詞用 <span class='en-highlight'>were</span>）。",
+          "常見時間指標：<span class='en-highlight'>at 8:00 last night, at that time, then, all morning yesterday</span>。",
+          "與過去簡單式搭配 <span class='en-highlight'>when</span>：長動作（背景持續進行）用<strong>過去進行式</strong>，短動作（突然插入打斷）用<strong>過去簡單式</strong>（例：<span class='en-highlight'>Mom was doing the dishes when the phone rang.</span>）。"
+        ]
+      },
+      {
+        title: "3-2 時間的逆讀法（past / to / quarter / half）",
+        items: [
+          "順讀法：先念「時」再念「分」，例：<span class='en-highlight'>12:30 = twelve thirty</span>。",
+          "逆讀法（先念「分」再念「時」）：",
+          "1～30 分用 <span class='en-highlight'>past</span>（過了幾分）：<span class='en-highlight'>12:30 = half past twelve</span>；<span class='en-highlight'>4:15 = a quarter past four</span>。",
+          "31～59 分用 <span class='en-highlight'>to</span>（差幾分到下一個整點）：<span class='en-highlight'>6:45 = a quarter to seven</span>（差 15 分到 7 點，<strong>小時要加 1</strong>！）；<span class='en-highlight'>9:50 = ten to ten</span>。"
+        ]
+      }
+    ],
+    dialogue: [
+      { speaker: "Dad", text: "What were you doing at a quarter to nine last night? I called you twice." },
+      { speaker: "Ken", text: "Sorry, Dad. I was mopping the floor in the living room, so I didn't hear my phone." },
+      { speaker: "Dad", text: "Thank you for sharing the housework. What about your sister?" },
+      { speaker: "Ken", text: "She was wiping the windows when you called." }
+    ],
+    svgTitle: "過去進行式 vs. 過去簡單式（長短動作交會圖）與時鐘逆讀法",
+    svgCaption: "高對比示意圖：波浪線代表持續的過去進行式，閃電代表突然插入的過去簡單式。",
+    svgContent: `
+      <svg viewBox="0 0 760 230" width="100%" height="230" xmlns="http://www.w3.org/2000/svg">
+        <rect x="10" y="10" width="740" height="210" rx="12" fill="#1e293b" stroke="#475569" stroke-width="2"/>
+        <!-- Left: Action Timeline -->
+        <rect x="25" y="25" width="440" height="180" rx="10" fill="#0f172a" stroke="#38bdf8" stroke-width="2"/>
+        <text x="245" y="52" fill="#38bdf8" font-size="15" font-weight="bold" text-anchor="middle">長動作（進行式）遇上短動作（簡單式）</text>
+        <path d="M 55 110 Q 85 90, 115 110 T 175 110 T 235 110 T 295 110 T 355 110 T 415 110" fill="none" stroke="#34d399" stroke-width="4"/>
+        <text x="235" y="85" fill="#34d399" font-size="13.5" font-weight="bold" text-anchor="middle">Mom was doing the dishes（長動作：持續洗碗）</text>
+        <line x1="265" y1="110" x2="265" y2="155" stroke="#f87171" stroke-width="4"/>
+        <circle cx="265" cy="110" r="7" fill="#f87171"/>
+        <text x="265" y="178" fill="#fca5a5" font-size="13.5" font-weight="bold" text-anchor="middle">when the phone rang（短動作：電話突然響）</text>
+
+        <!-- Right: Clock Rule -->
+        <rect x="480" y="25" width="255" height="180" rx="10" fill="#0f172a" stroke="#fbbf24" stroke-width="2"/>
+        <text x="607" y="52" fill="#fbbf24" font-size="15" font-weight="bold" text-anchor="middle">時間逆讀法黃金分割</text>
+        <text x="607" y="88" fill="#38bdf8" font-size="14" font-weight="bold" text-anchor="middle">1～30分：用 PAST（過）</text>
+        <text x="607" y="110" fill="#e2e8f0" font-size="13" text-anchor="middle">12:30 = half past twelve</text>
+        <line x1="505" y1="126" x2="710" y2="126" stroke="#475569" stroke-width="1.5"/>
+        <text x="607" y="152" fill="#f87171" font-size="14" font-weight="bold" text-anchor="middle">31～59分：用 TO（差幾分到）</text>
+        <text x="607" y="175" fill="#e2e8f0" font-size="13" text-anchor="middle">7:45 = a quarter to EIGHT (+1)</text>
+      </svg>
+    `,
+    misconceptions: [
+      {
+        myth: "寫出 7:45 的逆讀法時，直接寫成：a quarter to seven。",
+        truth: "a quarter to seven 是「差 15 分到 7 點」，也就是 6:45！7:45 是差 15 分到 8 點，所以必須寫成 a quarter to eight。"
+      },
+      {
+        myth: "以為只要句子有 when，兩邊就一定要一邊進行式、一邊簡單式。",
+        truth: "若兩個動作都是瞬間完成的連續動作（例如：當我開門時，我看到一隻貓），兩邊都用過去簡單式：When I opened the door, I saw a cat."
+      }
+    ],
+    lifeExamples: [
+      {
+        tag: "家庭教育與家務分工",
+        title: "家事不是媽媽一個人的事！週末家庭清潔時光",
+        desc: "在家庭生活中，每位成員都應分擔家務。描述週末上午全家分工的情景：「At ten past ten, Dad was sweeping the stairs, Mom was hanging the clothes, and I was taking out the trash.」"
+      },
+      {
+        tag: "生活不在場證明",
+        title: "向老師或家人說明昨晚特定時刻正在做的事",
+        desc: "當別人問「What were you doing at half past eight last night?」，回答「I was studying English.」能精準交代當時正在進行的狀態。"
+      }
+    ],
+    traps: [
+      {
+        title: "陷阱一：V-ing 拼字規則（重複字尾與去 e）",
+        desc: "mop → mopping、wipe → wiping、lie → lying 常在克漏字或填空題失分。",
+        rule: "單音節短母音+單子音重複字尾（mop → mopping, run → running）；字尾有不發音 e 去 e 加 ing（wipe → wiping, take → taking）。"
+      },
+      {
+        title: "陷阱二：a quarter = 15 分鐘，half = 30 分鐘",
+        desc: "quarter 原意為「四分之一」，1 小時（60 分）的四分之一就是 15 分鐘；half 為「一半」，即 30 分鐘。",
+        rule: "注意：a quarter 前面要加不定冠詞 a（a quarter past two），但 half 前面通常不加 a（half past two）。"
+      }
+    ],
+    subconcepts: [
+      { id: "u3_s1", name: "3-1 過去進行式基本句型" },
+      { id: "u3_s2", name: "3-2 長短動作與 when 搭配" },
+      { id: "u3_s3", name: "3-3 時間逆讀法 past / to" }
+    ],
+    questions: [
+      {
+        id: "u3_q1",
+        sub: "u3_s1",
+        q: "At 9:30 last night, my brothers ______ video games in their bedroom.",
+        options: ["played", "are playing", "were playing", "was playing"],
+        ans: 2,
+        quick: "At 9:30 last night 為「過去某精確時刻」，且主詞 brothers 為複數，用 were playing。",
+        detail: "當句子明確指出過去某個時間點（at 9:30 last night），表示該時刻動作正在進行，須用過去進行式；主詞 my brothers 為複數，be 動詞選 were。"
+      },
+      {
+        id: "u3_q2",
+        sub: "u3_s1",
+        q: "A: What ______ Jenny doing at that time? B: She ______ the floor.",
+        options: ["was; was mopping", "were; was moping", "was; mopped", "is; is mopping"],
+        ans: 0,
+        quick: "at that time（那時候）用過去進行式，且 mop 須重複字尾 p 變成 mopping。",
+        detail: "at that time 指示過去特定時刻正在進行的動作；Jenny 為第三人稱單數用 was，mop 為短母音加單子音，現在分詞須重複字尾 p 成為 mopping。"
+      },
+      {
+        id: "u3_q3",
+        sub: "u3_s2",
+        q: "When I ______ into the kitchen, my dad ______ dinner.",
+        options: ["walked; was cooking", "was walking; cooked", "walk; is cooking", "walked; cooks"],
+        ans: 0,
+        quick: "「走進廚房」是瞬間短動作（walked），「正在煮晚餐」是持續長動作（was cooking）。",
+        detail: "「煮晚餐」需要一段時間持續進行（背景長動作，用過去進行式 was cooking），「走進廚房」是瞬間插入的動作（短動作，用過去簡單式 walked）。"
+      },
+      {
+        id: "u3_q4",
+        sub: "u3_s2",
+        q: "While Lisa ______ a shower, the doorbell suddenly ______.",
+        options: ["took; was ringing", "was taking; rang", "takes; rings", "was taking; was ringing"],
+        ans: 1,
+        quick: "「洗澡」為持續進行的長動作（was taking），「門鈴突然響」為打斷的短動作（rang）。",
+        detail: "take a shower 是持續性動作，用過去進行式 was taking；suddenly（突然）提示門鈴響是瞬間發生的事件，用過去簡單式 rang。"
+      },
+      {
+        id: "u3_q5",
+        sub: "u3_s3",
+        q: "The school bus arrives at 7:45 a.m. Which is the right way to say 7:45?",
+        options: ["A quarter past seven", "A quarter to seven", "A quarter to eight", "Half past seven"],
+        ans: 2,
+        quick: "7:45 是「差 15 分鐘到 8 點」，逆讀法為 A quarter to eight。",
+        detail: "分鐘數超過 30 分（45 分）時，用「60 - 分鐘數 = 15（a quarter）」+ to +「下一個整點（7 + 1 = 8）」，即 A quarter to eight。"
+      },
+      {
+        id: "u3_q6",
+        sub: "u3_s3",
+        q: "Look at the clock! It's 10:15 now. We can also say it's ______.",
+        options: ["a quarter past ten", "a quarter to ten", "half past ten", "a quarter to eleven"],
+        ans: 0,
+        quick: "10:15 是「過了 10 點 15 分」，逆讀法為 a quarter past ten。",
+        detail: "分鐘數在 1～30 分之間用 past（過）；15 分鐘為 a quarter，因此 10:15 為 a quarter past ten。"
+      }
+    ],
+    videos: [
+      {
+        title: "過去進行式 vs. 過去簡單式（when / while 搭配完全解析）",
+        channel: "YouTube 國中英語文法教室（搜尋直達）",
+        query: "國中英文 過去進行式 過去簡單式 when",
+        think: "觀看前思考：當「我正在寫功課，突然停電了」這句話翻成英文時，哪一個動作要用 V-ing？"
+      },
+      {
+        title: "英文時間逆讀法（past / to / half / quarter）秒懂教學",
+        channel: "YouTube 實用英語發音與文法（搜尋直達）",
+        query: "英文時間逆讀法 past to quarter half",
+        think: "觀看前思考：看到介系詞 to 的時候，後面的「小時」為什麼要加 1？"
+      }
+    ]
+  },
+  {
+    id: "u4",
+    code: "Unit 4",
+    shortTitle: "職業探索｜不定詞・動名詞・虛主詞",
+    fullTitle: "Unit 4 What Do You Want to Be in the Future?",
+    examTag: "第二次段考範圍（第11～13週）",
+    issueTag: "生涯規劃教育・探索未來志向",
+    keypoints: [
+      {
+        title: "4-1 動詞後接不定詞（to V）vs. 動名詞（V-ing）",
+        items: [
+          "後接 <strong>不定詞（to + 原形動詞）</strong>（多表「未來計畫、意願、尚未做」）：<span class='en-highlight'>want, plan, need, decide, hope, would like</span>（例：<span class='en-highlight'>I want to be a software engineer.</span>）。",
+          "後接 <strong>動名詞（V-ing）</strong>（多表「習慣、享受、完成、停止」）：<span class='en-highlight'>enjoy, practice, finish, keep, mind, quit</span>（例：<span class='en-highlight'>He enjoys designing apps.</span>）。",
+          "兩者皆可且<strong>語意幾乎相同</strong>：<span class='en-highlight'>like, love, hate, start, begin</span>。",
+          "<strong>介系詞 + V-ing 鐵律</strong>：所有介系詞（<span class='en-highlight'>in, on, at, of, for, about, without, by</span>）後面若接動詞，<strong>一律用 V-ing</strong>（例：<span class='en-highlight'>She is good at solving problems.</span>）。"
+        ]
+      },
+      {
+        title: "4-2 動名詞當主詞與虛主詞 It 句型",
+        items: [
+          "動名詞片語當主詞（視為<strong>單數第三人稱</strong>）：<span class='en-highlight'>Learning a new language is fun.</span>（動詞用單數 <span class='en-highlight'>is</span>）。",
+          "虛主詞 It 句型（避免頭重腳輕）：<span class='en-highlight'>It is + 形容詞 + (for 人) + to + 原形動詞</span>（例：<span class='en-highlight'>It is important for us to find our interests.</span>）。"
+        ]
+      }
+    ],
+    dialogue: [
+      { speaker: "Ms. Lin", text: "What do you want to be in the future, Grace?" },
+      { speaker: "Grace", text: "I plan to be a marine biologist! I enjoy studying ocean animals and protecting the sea." },
+      { speaker: "Ms. Lin", text: "That's wonderful. Are you good at doing science experiments?" },
+      { speaker: "Grace", text: "Yes! It is exciting for me to explore nature." }
+    ],
+    svgTitle: "動詞後接 to V 與 V-ing 分類圖暨虛主詞 It 轉換結構",
+    svgCaption: "高對比分類圖：清楚區分「未來意願（to V）」、「享受完成（V-ing）」及「介系詞後必接 V-ing」。",
+    svgContent: `
+      <svg viewBox="0 0 760 225" width="100%" height="225" xmlns="http://www.w3.org/2000/svg">
+        <rect x="10" y="10" width="740" height="205" rx="12" fill="#1e293b" stroke="#475569" stroke-width="2"/>
+        <!-- Box 1: to V -->
+        <rect x="25" y="25" width="225" height="110" rx="8" fill="#0f172a" stroke="#38bdf8" stroke-width="2"/>
+        <text x="137" y="50" fill="#38bdf8" font-size="14.5" font-weight="bold" text-anchor="middle">只接 to V（未來計畫）</text>
+        <text x="137" y="76" fill="#f8fafc" font-size="13.5" text-anchor="middle">want / plan / need</text>
+        <text x="137" y="98" fill="#f8fafc" font-size="13.5" text-anchor="middle">decide / hope / would like</text>
+        <text x="137" y="122" fill="#93c5fd" font-size="12.5" text-anchor="middle">例：plan to be a doctor</text>
+
+        <!-- Box 2: V-ing -->
+        <rect x="267" y="25" width="225" height="110" rx="8" fill="#0f172a" stroke="#34d399" stroke-width="2"/>
+        <text x="379" y="50" fill="#34d399" font-size="14.5" font-weight="bold" text-anchor="middle">只接 V-ing（享受完成）</text>
+        <text x="379" y="76" fill="#f8fafc" font-size="13.5" text-anchor="middle">enjoy / practice / finish</text>
+        <text x="379" y="98" fill="#f8fafc" font-size="13.5" text-anchor="middle">keep / mind / quit</text>
+        <text x="379" y="122" fill="#6ee7b7" font-size="12.5" text-anchor="middle">例：enjoy drawing comics</text>
+
+        <!-- Box 3: Preposition + V-ing -->
+        <rect x="509" y="25" width="226" height="110" rx="8" fill="#0f172a" stroke="#fbbf24" stroke-width="2"/>
+        <text x="622" y="50" fill="#fbbf24" font-size="14.5" font-weight="bold" text-anchor="middle">介系詞 + V-ing 鐵律</text>
+        <text x="622" y="76" fill="#f8fafc" font-size="13.5" text-anchor="middle">be good at / talk about</text>
+        <text x="622" y="98" fill="#f8fafc" font-size="13.5" text-anchor="middle">thank you for / without</text>
+        <text x="622" y="122" fill="#fde047" font-size="12.5" text-anchor="middle">例：good at cooking</text>
+
+        <!-- Bottom: Dummy It -->
+        <rect x="25" y="148" width="710" height="52" rx="8" fill="#1e1b4b" stroke="#818cf8" stroke-width="2"/>
+        <text x="380" y="179" fill="#e0e7ff" font-size="14.5" font-weight="bold" text-anchor="middle">虛主詞轉換：[Helping others] is great.  ⇔  [It] is great [to help others].（注意：虛主詞後面用 to V！）</text>
+      </svg>
+    `,
+    misconceptions: [
+      {
+        myth: "看到 look forward to（期待）或 be used to（習慣於）的 to，後面就接原形動詞。",
+        truth: "這裡的 to 是「介系詞」，不是不定詞符號！所以後面必須接 V-ing（例：I look forward to seeing you.）。"
+      },
+      {
+        myth: "動名詞當主詞時，因為看到名詞複數就用複數動詞，例如：Playing video games are fun.",
+        truth: "整件事「打電動」是一件單數行為，動名詞當主詞視為「第三人稱單數」，動詞必須用 is（Playing video games is fun.）。"
+      }
+    ],
+    lifeExamples: [
+      {
+        tag: "生涯規劃與自我覺察",
+        title: "從興趣連結未來職業：製作個人生涯探索卡",
+        desc: "思考自己的強項與熱情：「I am good at listening to others, and I enjoy helping people solve problems. Maybe I can be a counselor（心理諮商師）in the future.」"
+      },
+      {
+        tag: "日常禮貌請求",
+        title: "使用 Would you mind + V-ing 禮貌請人幫忙",
+        desc: "在圖書館或教室請同學開窗戶時，說「Would you mind opening the window?」比直接命令更有禮貌，且 mind 後面必接 V-ing。"
+      }
+    ],
+    traps: [
+      {
+        title: "陷阱一：虛主詞 It 句型後面誤用 V-ing",
+        desc: "學生背了動名詞當主詞，改寫成 It is fun... 時也跟著寫 V-ing。",
+        rule: "句首是「動作」用 V-ing（Swimming is fun.）；句首是「It」時，真主詞在後面用 to V（It is fun to swim.）。"
+      },
+      {
+        title: "陷阱二：stop + to V 與 stop + V-ing 的語意差異",
+        desc: "段考常考：He stopped ______ (smoke) because it's bad for his health.",
+        rule: "stop + V-ing = 戒掉、停止正在做的事；stop + to V = 停下原本的事「去做另一件事」。"
+      }
+    ],
+    subconcepts: [
+      { id: "u4_s1", name: "4-1 動詞後接 to V / V-ing" },
+      { id: "u4_s2", name: "4-2 介系詞 + V-ing" },
+      { id: "u4_s3", name: "4-3 動名詞主詞與虛主詞 It" }
+    ],
+    questions: [
+      {
+        id: "u4_q1",
+        sub: "u4_s1",
+        q: "Kevin enjoys ______ basketball with his classmates after school, and he plans ______ a basketball player.",
+        options: ["to play; to be", "playing; to be", "playing; being", "to play; being"],
+        ans: 1,
+        quick: "enjoy 後接 V-ing（playing）；plan 後接 to V（to be）。",
+        detail: "enjoy（享受）屬於只接動名詞 V-ing 的動詞；plan（計畫）表示未來意願，後接不定詞 to V。"
+      },
+      {
+        id: "u4_q2",
+        sub: "u4_s1",
+        q: "You should finish ______ your homework before watching TV.",
+        options: ["do", "to do", "doing", "did"],
+        ans: 2,
+        quick: "finish（完成）後面只能接動名詞 V-ing。",
+        detail: "finish、practice、enjoy、keep、mind 等動詞後方若接動作，一律使用動名詞 V-ing，故選 doing。"
+      },
+      {
+        id: "u4_q3",
+        sub: "u4_s2",
+        q: "Thank you for ______ me with my science report. You are so kind!",
+        options: ["help", "to help", "helping", "helped"],
+        ans: 2,
+        quick: "for 是介系詞，介系詞後面一律接 V-ing（helping）。",
+        detail: "英文黃金鐵律：所有介系詞（in, on, at, for, of, about, without, by 等）後方若接動詞，必須轉為動名詞 V-ing。"
+      },
+      {
+        id: "u4_q4",
+        sub: "u4_s2",
+        q: "Mia is very good at ______ stories, so she wants to be a writer.",
+        options: ["write", "writing", "to write", "wrote"],
+        ans: 1,
+        quick: "be good at（擅長於）的 at 為介系詞，後面必接 V-ing（writing）。",
+        detail: "at 為介系詞，後方接動名詞；write 字尾為不發音的 e，去 e 加 ing 成為 writing。"
+      },
+      {
+        id: "u4_q5",
+        sub: "u4_s3",
+        q: "______ early and exercising every day ______ good for your health.",
+        options: ["Getting up; is", "Get up; are", "Getting up; are", "To get up; are"],
+        ans: 0,
+        quick: "「早起並運動」視為單一健康生活習慣，動名詞當主詞，後方 be 動詞用單數 is。",
+        detail: "動詞置於句首當主詞時需改為動名詞（Getting up），且「早起加上運動」在語意上視為一體的養生習慣，故用單數動詞 is。"
+      },
+      {
+        id: "u4_q6",
+        sub: "u4_s3",
+        q: "It is very convenient ______ the MRT to school in Taipei.",
+        options: ["take", "taking", "to take", "took"],
+        ans: 2,
+        quick: "虛主詞 It 句型：It is + 形容詞 + to + 原形動詞。",
+        detail: "句首的 It 為虛主詞，真正的主詞在後方，須用不定詞片語「to + 原形動詞（to take）」來平衡句子結構。"
+      }
+    ],
+    videos: [
+      {
+        title: "國中英文必考｜後接 to V 與 V-ing 動詞分類記憶口訣",
+        channel: "YouTube 國中會考文法總複習（搜尋直達）",
+        query: "國中英文 不定詞 動名詞 want plan enjoy finish",
+        think: "觀看前思考：為什麼 want、plan、hope 這類詞後面都接 to V，而 finish、enjoy 卻接 V-ing？"
+      },
+      {
+        title: "動名詞當主詞與虛主詞 It 句型轉換全攻略",
+        channel: "YouTube 英語句型解析頻道（搜尋直達）",
+        query: "國中英文 動名詞當主詞 虛主詞 It is",
+        think: "觀看前思考：如何把「學英文很有趣」分別用 Learning 開頭與 It 開頭寫出來？"
+      }
+    ]
+  },
+  {
+    id: "u5",
+    code: "Unit 5",
+    shortTitle: "旅行與問路｜交通工具・方向指引・go+V-ing",
+    fullTitle: "Unit 5 How Do We Go to the Hotel?",
+    examTag: "第三次段考範圍（第15～17週）",
+    issueTag: "旅遊素養・地理方位與戶外休閒",
+    keypoints: [
+      {
+        title: "5-1 詢問交通方式與指示方向（Imperatives & Prepositions）",
+        items: [
+          "問路句型：<span class='en-highlight'>How do / can I get to + 地點?</span> 或 <span class='en-highlight'>Can you tell me the way to + 地點?</span>（注意：<span class='en-highlight'>home / here / there</span> 前面<strong>不加 to</strong>）。",
+          "指示方向祈使句（<strong>原形動詞開頭</strong>）：<span class='en-highlight'>Go straight (along / down) Oak Street.</span>（直走）、<span class='en-highlight'>Turn left / right at the corner.</span>（在轉角左／右轉）、<span class='en-highlight'>Cross the street.</span>（過馬路）。",
+          "位置介系詞：<span class='en-highlight'>on your left / right</span>（在你的左／右手邊）、<span class='en-highlight'>across from</span>（在……對面）、<span class='en-highlight'>between A and B</span>（在 A 和 B 之間）、<span class='en-highlight'>next to</span>（在……隔壁）。"
+        ]
+      },
+      {
+        title: "5-2 交通工具表達（by + 交通工具 vs. 動詞片語）與 go + V-ing",
+        items: [
+          "介系詞片語（放句尾）：<span class='en-highlight'>by bus / MRT / train / bike / plane / car</span>（<strong>不加 a / the，也不加 s</strong>）；走路為 <span class='en-highlight'>on foot</span>。",
+          "動詞片語（放主詞後）：<span class='en-highlight'>take a/the bus (MRT / train)</span>、<span class='en-highlight'>ride a bike / scooter</span>、<span class='en-highlight'>drive a car</span>、<span class='en-highlight'>walk to...</span>。",
+          "戶外休閒活動：<span class='en-highlight'>go + V-ing</span>（從事某項戶外活動），如 <span class='en-highlight'>go hiking</span>（健行）、<span class='en-highlight'>go camping</span>（露營）、<span class='en-highlight'>go surfing</span>（衝浪）、<span class='en-highlight'>go shopping</span>（購物）。"
+        ]
+      }
+    ],
+    dialogue: [
+      { speaker: "Tourist", text: "Excuse me, how can we get to the Tainan Art Museum?" },
+      { speaker: "Student", text: "Just go straight down this road for two blocks and turn right on Nanmen Road. It's on your left, across from Confucius Temple." },
+      { speaker: "Tourist", text: "Can we get there on foot, or should we take a bus?" },
+      { speaker: "Student", text: "It's very close! You can walk there in five minutes." }
+    ],
+    svgTitle: "指路方位詞與交通工具「介系詞 vs. 動詞」雙軌轉換圖",
+    svgCaption: "高對比地圖與語法對照：上半部為街區方位指引，下半部為交通方式兩種寫法互換。",
+    svgContent: `
+      <svg viewBox="0 0 760 230" width="100%" height="230" xmlns="http://www.w3.org/2000/svg">
+        <rect x="10" y="10" width="740" height="210" rx="12" fill="#1e293b" stroke="#475569" stroke-width="2"/>
+        <!-- Map diagram -->
+        <rect x="25" y="25" width="335" height="180" rx="10" fill="#0f172a" stroke="#38bdf8" stroke-width="2"/>
+        <text x="192" y="48" fill="#38bdf8" font-size="14.5" font-weight="bold" text-anchor="middle">街區指路黃金用語</text>
+        <!-- Roads -->
+        <rect x="65" y="95" width="255" height="26" fill="#334155"/>
+        <rect x="175" y="60" width="26" height="130" fill="#334155"/>
+        <text x="192" y="112" fill="#cbd5e1" font-size="11" text-anchor="middle">Park Road</text>
+        <!-- Landmarks -->
+        <rect x="85" y="62" width="75" height="26" rx="4" fill="#0d9488"/>
+        <text x="122" y="79" fill="#ffffff" font-size="11.5" font-weight="bold" text-anchor="middle">Hotel</text>
+        <rect x="85" y="128" width="75" height="26" rx="4" fill="#d97706"/>
+        <text x="122" y="145" fill="#ffffff" font-size="11.5" font-weight="bold" text-anchor="middle">Bank</text>
+        <text x="192" y="185" fill="#fde047" font-size="12.5" font-weight="bold" text-anchor="middle">Hotel is ACROSS FROM Bank（在對面）</text>
+
+        <!-- Transport comparison -->
+        <rect x="375" y="25" width="360" height="180" rx="10" fill="#0f172a" stroke="#34d399" stroke-width="2"/>
+        <text x="555" y="50" fill="#34d399" font-size="14.5" font-weight="bold" text-anchor="middle">交通工具兩種句型互換（切勿混用！）</text>
+        <rect x="392" y="66" width="326" height="54" rx="6" fill="#1e293b"/>
+        <text x="555" y="88" fill="#38bdf8" font-size="13.5" font-weight="bold" text-anchor="middle">1. 動詞放中間：take a / the + 交通工具</text>
+        <text x="555" y="109" fill="#ffffff" font-size="13" text-anchor="middle">I take the MRT to school. / I walk to school.</text>
+
+        <rect x="392" y="132" width="326" height="58" rx="6" fill="#1e293b"/>
+        <text x="555" y="154" fill="#fbbf24" font-size="13.5" font-weight="bold" text-anchor="middle">2. 介系詞放句尾：by + 單數原形（無冠詞）</text>
+        <text x="555" y="176" fill="#ffffff" font-size="13" text-anchor="middle">I go to school by MRT. / I go to school on foot.</text>
+      </svg>
+    `,
+    misconceptions: [
+      {
+        myth: "混用動詞與介系詞：I go to school by take a bus. 或 I go to school by a bus.",
+        truth: "句子裡已經有動詞 go，交通工具放句尾直接用「by + 交通工具原形」，不加 a/the（I go to school by bus.）。"
+      },
+      {
+        myth: "走路說成 by foot 或 by walk。",
+        truth: "「走路」的介系詞固定搭配是 on foot（I go to school on foot.）；若當動詞則直接說 I walk to school."
+      }
+    ],
+    lifeExamples: [
+      {
+        tag: "城市觀光與在地導覽",
+        title: "在臺南孔廟與美術館園區為外國遊客指路",
+        desc: "當外國旅客問路時，結合地標與方位詞最實用：「Go straight along Zhongzheng Road, and you will see the museum on your right.」"
+      },
+      {
+        tag: "週末戶外休閒規劃",
+        title: "用 go + V-ing 規劃假日活動",
+        desc: "週末和家人去海邊衝浪或去山林露營，英文簡潔有力：「We often go camping in the mountains or go surfing at the beach.」"
+      }
+    ],
+    traps: [
+      {
+        title: "陷阱一：get to / go to 遇到 home, here, there",
+        desc: "題目出現 How can I get ______ home? 選項故意放 to。",
+        rule: "home, here, there 在此當「地方副詞」，前面絕對不能加介系詞 to（正確：get home / go there）。"
+      },
+      {
+        title: "陷阱二：ride 與 take 的交通工具搭配差異",
+        desc: "跨坐式的交通工具（腳踏車、機車、馬）用 ride；搭乘大眾運輸或汽車內部用 take。",
+        rule: "ride a bike / scooter / horse；take a bus / train / plane / taxi / the MRT。"
+      }
+    ],
+    subconcepts: [
+      { id: "u5_s1", name: "5-1 問路與方位介系詞" },
+      { id: "u5_s2", name: "5-2 交通工具句型轉換" },
+      { id: "u5_s3", name: "5-3 go + V-ing 戶外活動" }
+    ],
+    questions: [
+      {
+        id: "u5_q1",
+        sub: "u5_s1",
+        q: "Walk along First Street for two blocks and ______ left on Park Road. The bank is ______ your right.",
+        options: ["turn; on", "turning; in", "to turn; at", "turns; on"],
+        ans: 0,
+        quick: "指路祈使句用原形動詞（turn），「在你的右邊」介系詞固定用 on（on your right）。",
+        detail: "and 連接對等的祈使句，故與 Walk 對稱使用原形動詞 turn；表示「在某人的左／右手邊」固定搭配介系詞 on（on your left / right）。"
+      },
+      {
+        id: "u5_q2",
+        sub: "u5_s1",
+        q: "The post office is ______ the library and the supermarket.",
+        options: ["across", "next", "between", "under"],
+        ans: 2,
+        quick: "句尾有 and 連接兩個地點，固定搭配 between A and B（在 A 和 B 之間）。",
+        detail: "across 需搭配 from（across from）；next 需搭配 to（next to）；只有 between 搭配 and（between A and B）。"
+      },
+      {
+        id: "u5_q3",
+        sub: "u5_s2",
+        q: "My father usually goes to work ______, because the office is near our house.",
+        options: ["by foot", "on foot", "walk", "by a bike"],
+        ans: 1,
+        quick: "句中已有動詞 goes，句尾「走路」的介系詞片語為 on foot。",
+        detail: "句子已有主要動詞 goes，後方需接方式副詞片語：「走路」固定為 on foot；若用 by 則後面不可加冠詞 a（應為 by bike）。"
+      },
+      {
+        id: "u5_q4",
+        sub: "u5_s2",
+        q: "A: How did you get ______ last night? B: I ______ a taxi.",
+        options: ["to home; took", "home; took", "home; by", "to home; rode"],
+        ans: 1,
+        quick: "home 為地方副詞，前面不加 to；搭計程車的動詞用 took（take a taxi）。",
+        detail: "1. get home 中間不可加 to。2. 回答句缺主要動詞，計程車是搭乘在車廂內，過去式動詞用 took。"
+      },
+      {
+        id: "u5_q5",
+        sub: "u5_s3",
+        q: "It's sunny and warm today. Let's go ______ in the mountains!",
+        options: ["hike", "to hike", "hiking", "hiked"],
+        ans: 2,
+        quick: "從事戶外休閒活動固定句型：go + V-ing（go hiking 去健行）。",
+        detail: "go + V-ing 表示「去從事某項戶外或休閒活動」，如 go hiking、go camping、go fishing、go shopping。"
+      },
+      {
+        id: "u5_q6",
+        sub: "u5_s3",
+        q: "My family ______ every summer vacation. We love sleeping in a tent under the stars.",
+        options: ["goes camp", "go camping", "goes camping", "going camping"],
+        ans: 2,
+        quick: "My family 指「我家（單一家庭單位）」用單數動詞 goes，後接 camping。",
+        detail: "My family 在此視為整體家庭單位（單數），every summer vacation 表現在習慣，故用 goes camping。"
+      }
+    ],
+    videos: [
+      {
+        title: "國中英語｜問路與指路方位詞（across from / between / on your left）",
+        channel: "YouTube 情境英語會話教學（搜尋直達）",
+        query: "國中英文 問路 指路 across from between",
+        think: "觀看前思考：go straight、turn left、cross the street 在路口轉彎時該怎麼組合？"
+      },
+      {
+        title: "交通工具句型總整理（by + 交通工具 vs. take / ride / drive）",
+        channel: "YouTube 國中文法核心攻略（搜尋直達）",
+        query: "國中英文 交通工具 by take ride on foot",
+        think: "觀看前思考：如何把「我每天搭捷運上學」改寫成兩種完全正確的英文句子？"
+      }
+    ]
+  },
+  {
+    id: "u6",
+    code: "Unit 6",
+    shortTitle: "購物與消費｜未來式・四大「花費」動詞",
+    fullTitle: "Unit 6 I'll Take Two Pairs of Gloves",
+    examTag: "第三次段考範圍（第18～20週）",
+    issueTag: "生命教育・理性消費與時間價值",
+    keypoints: [
+      {
+        title: "6-1 未來式（will + 原形動詞 vs. be going to + 原形動詞）",
+        items: [
+          "使用時機：表示「未來將要發生」的計畫或預測（常見時間副詞：<span class='en-highlight'>tomorrow, next week, soon, in three days, tonight</span>）。",
+          "結構一（臨時決定／一般預測）：<span class='en-highlight'>主詞 + will + 原形動詞</span>（否定：<span class='en-highlight'>won't + V</span>）。",
+          "結構二（事先計畫／有跡象顯示）：<span class='en-highlight'>主詞 + am / is / are + going to + 原形動詞</span>。",
+          "<strong>未來式禁忌</strong>：will 與 be going to <strong>絕對不可同時出現</strong>（❌ I will going to buy...）；且 <span class='en-highlight'>There will be...</span>（將會有）不可寫成 There will have。"
+        ]
+      },
+      {
+        title: "6-2 四大「花費」動詞超級比一比（spend / cost / take / pay）",
+        items: [
+          "<strong>spend（人當主詞；可花錢也可花時間）</strong>：<span class='en-highlight'>人 + spend + 金錢/時間 + (in) V-ing / on 事物</span>。",
+          "<strong>pay（人當主詞；只花錢）</strong>：<span class='en-highlight'>人 + pay + 金錢 + for + 事物</span>。",
+          "<strong>cost（事物／It 當主詞；只花錢）</strong>：<span class='en-highlight'>事物 + cost + (人) + 金錢</span> 或 <span class='en-highlight'>It costs + 人 + 金錢 + to V</span>。",
+          "<strong>take（事物／It 當主詞；只花時間）</strong>：<span class='en-highlight'>It takes + (人) + 時間 + to V</span> 或 <span class='en-highlight'>事物 + takes + (人) + 時間</span>。",
+          "詢問花費時間用 <span class='en-highlight'>How long...?</span>；詢問花費金錢用 <span class='en-highlight'>How much...?</span>。"
+        ]
+      }
+    ],
+    dialogue: [
+      { speaker: "Clerk", text: "Welcome! How can I help you today?" },
+      { speaker: "Ruby", text: "I'm looking for warm gloves. How much do these gloves cost?" },
+      { speaker: "Clerk", text: "They cost NT$300 a pair. If you buy two pairs, you'll get 20% off." },
+      { speaker: "Ruby", text: "Great! I'll take two pairs of gloves. I'll pay NT$480 for them." }
+    ],
+    svgTitle: "四大「花費」動詞（spend / pay / cost / take）主詞與受詞矩陣",
+    svgCaption: "高對比核心矩陣：先看「主詞是人還是物」，再看「花錢還是花時間」，三秒鎖定正確動詞！",
+    svgContent: `
+      <svg viewBox="0 0 760 235" width="100%" height="235" xmlns="http://www.w3.org/2000/svg">
+        <rect x="10" y="10" width="740" height="215" rx="12" fill="#1e293b" stroke="#475569" stroke-width="2"/>
+        <!-- Header Row -->
+        <rect x="25" y="25" width="140" height="40" rx="6" fill="#334155"/>
+        <text x="95" y="50" fill="#f8fafc" font-size="14" font-weight="bold" text-anchor="middle">動詞</text>
+        <rect x="175" y="25" width="120" height="40" rx="6" fill="#334155"/>
+        <text x="235" y="50" fill="#f8fafc" font-size="14" font-weight="bold" text-anchor="middle">主詞</text>
+        <rect x="305" y="25" width="130" height="40" rx="6" fill="#334155"/>
+        <text x="370" y="50" fill="#f8fafc" font-size="14" font-weight="bold" text-anchor="middle">花費對象</text>
+        <rect x="445" y="25" width="290" height="40" rx="6" fill="#334155"/>
+        <text x="590" y="50" fill="#f8fafc" font-size="14" font-weight="bold" text-anchor="middle">必背固定句型</text>
+
+        <!-- Row 1: spend -->
+        <text x="95" y="92" fill="#38bdf8" font-size="15" font-weight="bold" text-anchor="middle">spend</text>
+        <text x="235" y="92" fill="#fde047" font-size="14" font-weight="bold" text-anchor="middle">人</text>
+        <text x="370" y="92" fill="#f8fafc" font-size="14" text-anchor="middle">錢 / 時間</text>
+        <text x="590" y="92" fill="#bae6fd" font-size="13.5" font-weight="bold" text-anchor="middle">人 + spend + 錢/時間 + V-ing / on 物</text>
+
+        <!-- Row 2: pay -->
+        <line x1="25" y1="106" x2="735" y2="106" stroke="#334155"/>
+        <text x="95" y="130" fill="#38bdf8" font-size="15" font-weight="bold" text-anchor="middle">pay</text>
+        <text x="235" y="130" fill="#fde047" font-size="14" font-weight="bold" text-anchor="middle">人</text>
+        <text x="370" y="130" fill="#f8fafc" font-size="14" text-anchor="middle">只花 錢</text>
+        <text x="590" y="130" fill="#bae6fd" font-size="13.5" font-weight="bold" text-anchor="middle">人 + pay + 錢 + FOR + 物</text>
+
+        <!-- Row 3: cost -->
+        <line x1="25" y1="144" x2="735" y2="144" stroke="#334155"/>
+        <text x="95" y="168" fill="#34d399" font-size="15" font-weight="bold" text-anchor="middle">cost</text>
+        <text x="235" y="168" fill="#fca5a5" font-size="14" font-weight="bold" text-anchor="middle">事物 / It</text>
+        <text x="370" y="168" fill="#f8fafc" font-size="14" text-anchor="middle">只花 錢</text>
+        <text x="590" y="168" fill="#a7f3d0" font-size="13.5" font-weight="bold" text-anchor="middle">物 + cost + 人 + 錢 / It costs 人 錢 to V</text>
+
+        <!-- Row 4: take -->
+        <line x1="25" y1="182" x2="735" y2="182" stroke="#334155"/>
+        <text x="95" y="206" fill="#34d399" font-size="15" font-weight="bold" text-anchor="middle">take</text>
+        <text x="235" y="206" fill="#fca5a5" font-size="14" font-weight="bold" text-anchor="middle">事物 / It</text>
+        <text x="370" y="206" fill="#f8fafc" font-size="14" text-anchor="middle">只花 時間</text>
+        <text x="590" y="206" fill="#a7f3d0" font-size="13.5" font-weight="bold" text-anchor="middle">It + takes + 人 + 時間 + TO V</text>
+      </svg>
+    `,
+    misconceptions: [
+      {
+        myth: "寫出：It spent me two hours to finish the homework. 或 I took two hours doing my homework.",
+        truth: "主詞與動詞完全配錯！虛主詞 It 當主詞「花時間」只能用 take（It took me two hours to finish...）；「人」當主詞只能用 spend（I spent two hours finishing...）。"
+      },
+      {
+        myth: "把「明天將會有一場大雨」寫成：There will have a heavy rain tomorrow.",
+        truth: "There be 句型的未來式是「There will be...」或「There is/are going to be...」，絕對不能用 have！"
+      }
+    ],
+    lifeExamples: [
+      {
+        tag: "理性消費與購物會話",
+        title: "在服飾店挑選手套與確認折扣價格",
+        desc: "英文中 gloves（手套）、shoes（鞋子）、socks（襪子）、glasses（眼鏡）、pants（長褲）常以成雙或複數出現，計算單位要用「a pair of / two pairs of」。決定購買時最道地的說法是「I'll take it / them.」。"
+      },
+      {
+        tag: "時間管理與學習規劃",
+        title: "用 take 與 spend 檢視每日讀書與滑手機時間",
+        desc: "「It takes me 40 minutes to review English every night.」與「I spend 40 minutes reviewing English every night.」兩句話意思相同，練習互換能大幅提升寫作靈活度。"
+      }
+    ],
+    traps: [
+      {
+        title: "陷阱一：spend 與 take 後面動詞形式完全不同",
+        desc: "段考選擇題最愛把 V-ing 與 to V 放在選項中測試。",
+        rule: "口訣：spend 接 V-ing（spend 時間 V-ing）；take 接 to V（It takes 時間 to V）。"
+      },
+      {
+        title: "陷阱二：cost 的三態同形（cost - cost - cost）",
+        desc: "看到過去時間 yesterday，學生容易誤選 costed。",
+        rule: "cost 是不規則動詞，過去式與過去分詞皆為 cost（The jacket cost me NT$1,000 yesterday.）。"
+      }
+    ],
+    subconcepts: [
+      { id: "u6_s1", name: "6-1 未來式 will / be going to" },
+      { id: "u6_s2", name: "6-2 花錢動詞 spend / pay / cost" },
+      { id: "u6_s3", name: "6-3 花時間動詞 spend vs. take" }
+    ],
+    questions: [
+      {
+        id: "u6_q1",
+        sub: "u6_s1",
+        q: "There ______ a welcome party for the new students next Friday.",
+        options: ["will have", "is going to have", "will be", "are going to be"],
+        ans: 2,
+        quick: "There be 句型的未來式用 There will be（後面不可用 have），且 party 為單數。",
+        detail: "表示「某時某地將會有某活動」用 There will be 或 There is going to be；主詞 a welcome party 為單數，故選 will be。"
+      },
+      {
+        id: "u6_q2",
+        sub: "u6_s1",
+        q: "Look at the dark clouds in the sky! It ______ soon.",
+        options: ["rained", "is going to rain", "rains", "will going to rain"],
+        ans: 1,
+        quick: "看到烏雲密布（有明顯跡象的未來預測），用 is going to + 原形動詞。",
+        detail: "1. 根據眼前跡象（dark clouds）推斷即將發生的事，最適合用 be going to + 原形動詞。2. will 與 going to 不可連用。"
+      },
+      {
+        id: "u6_q3",
+        sub: "u6_s2",
+        q: "The new smartphone ______ David NT$25,000 yesterday.",
+        options: ["spent", "paid", "cost", "took"],
+        ans: 2,
+        quick: "主詞是「事物（The new smartphone）」且花費「金錢」，過去式用 cost。",
+        detail: "主詞為物品（smartphone），後方為人（David）與金錢（NT$25,000），符合「物 + cost + 人 + 金錢」句型，且 cost 過去式同形。"
+      },
+      {
+        id: "u6_q4",
+        sub: "u6_s2",
+        q: "Emily ______ NT$500 ______ those two pairs of socks.",
+        options: ["spent; to", "paid; for", "cost; for", "took; on"],
+        ans: 1,
+        quick: "「人 + pay + 金錢 + for + 物品」，故選 paid; for。",
+        detail: "主詞為人（Emily），後方先接金額再接物品，介系詞為 for 時，動詞必須用 pay（過去式 paid）；若用 spent 介系詞則需為 on。"
+      },
+      {
+        id: "u6_q5",
+        sub: "u6_s3",
+        q: "It ______ me about thirty minutes ______ to school by MRT every morning.",
+        options: ["spends; going", "takes; to go", "costs; to go", "takes; going"],
+        ans: 1,
+        quick: "虛主詞 It 當主詞＋花時間＋後方用不定詞 to V，固定搭配 takes; to go。",
+        detail: "句型為「It takes + 人 + 時間 + to + 原形動詞」，表示「做某事花費某人多少時間」。"
+      },
+      {
+        id: "u6_q6",
+        sub: "u6_s3",
+        q: "How long did you spend ______ the science project last weekend?",
+        options: ["do", "to do", "doing", "did"],
+        ans: 2,
+        quick: "人 + spend + 時間 + (in) V-ing，故選 doing。",
+        detail: "spend 後方若接動作，介系詞 in 可省略，但動詞一定要用動名詞 V-ing 形式（doing）。"
+      }
+    ],
+    videos: [
+      {
+        title: "國中英語｜未來式 will 與 be going to 完整比較與 There will be",
+        channel: "YouTube 國中英語文法精講（搜尋直達）",
+        query: "國中英文 未來式 will be going to There will be",
+        think: "觀看前思考：為什麼「這週六將會有一場籃球賽」不能寫成 There will have a basketball game?"
+      },
+      {
+        title: "四大花費動詞 spend / pay / cost / take 秒殺口訣與句型轉換",
+        channel: "YouTube 會考英語必考文法（搜尋直達）",
+        query: "國中英文 花費動詞 spend pay cost take",
+        think: "觀看前思考：如何把「買這件外套花了我 800 元」分別用 I（人）和 The coat（物）當主詞寫出來？"
+      }
+    ]
+  },
+  {
+    id: "review",
+    code: "跨單元總複習",
+    shortTitle: "三次段考綜合診斷｜跨科閱讀素養",
+    fullTitle: "Review 1–3 跨單元文法整合與素養閱讀挑戰",
+    examTag: "第一次～第三次段考綜合檢核",
+    issueTag: "跨科整合・時態與句型大混戰",
+    keypoints: [
+      {
+        title: "R-1 國中八上四大核心時態快速辨識表",
+        items: [
+          "<strong>現在簡單式</strong>：表習慣、事實、真理（<span class='en-highlight'>every day, usually, always</span>）。",
+          "<strong>過去簡單式</strong>：過去特定時間發生的動作（<span class='en-highlight'>yesterday, last night, ago, in 2023</span>）。",
+          "<strong>過去進行式</strong>：過去某精確時刻正在進行（<span class='en-highlight'>at 8:00 yesterday, at that time, when + 過去式</span>）。",
+          "<strong>未來簡單式</strong>：未來計畫或預測（<span class='en-highlight'>tomorrow, next week, soon, in + 一段時間</span>）。"
+        ]
+      },
+      {
+        title: "R-2 動詞後接形式總整理（原形 / to V / V-ing）",
+        items: [
+          "<strong>接原形動詞</strong>：助動詞（<span class='en-highlight'>did, didn't, will, won't, can, should</span>）之後、祈使句句首。",
+          "<strong>接 to + 原形動詞</strong>：<span class='en-highlight'>want, plan, need, decide, hope</span>、虛主詞 <span class='en-highlight'>It is + adj. + to V</span>、<span class='en-highlight'>It takes + 時間 + to V</span>。",
+          "<strong>接 V-ing</strong>：<span class='en-highlight'>enjoy, finish, practice, keep, mind</span>、所有<strong>介系詞</strong>之後、<span class='en-highlight'>go + V-ing</span>、<span class='en-highlight'>spend + 時間/錢 + V-ing</span>。"
+        ]
+      }
+    ],
+    dialogue: [
+      { speaker: "Teacher", text: "Before you take the final exam, remember to check the time words in every sentence!" },
+      { speaker: "Student", text: "Got it! If I see 'at 7:30 last night', I'll use was or were plus V-ing." },
+      { speaker: "Teacher", text: "Exactly! And if there is a preposition like 'at', 'for', or 'without', what follows?" },
+      { speaker: "Student", text: "Always V-ing! Spending time reviewing mistakes makes us stronger." }
+    ],
+    svgTitle: "八上全學期「動詞變化決策樹」三步通關圖",
+    svgCaption: "高對比決策圖：面對任何文法填空題，依序檢查「1. 前方有無助動詞/介系詞 → 2. 主詞單複數 → 3. 時間副詞」。",
+    svgContent: `
+      <svg viewBox="0 0 760 220" width="100%" height="220" xmlns="http://www.w3.org/2000/svg">
+        <rect x="10" y="10" width="740" height="200" rx="12" fill="#1e293b" stroke="#475569" stroke-width="2"/>
+        <!-- Step 1 -->
+        <rect x="28" y="32" width="215" height="156" rx="10" fill="#0f172a" stroke="#38bdf8" stroke-width="2"/>
+        <text x="135" y="58" fill="#38bdf8" font-size="15" font-weight="bold" text-anchor="middle">Step 1：看空格「前面」</text>
+        <text x="135" y="90" fill="#f8fafc" font-size="13.5" text-anchor="middle">• 助動詞 did/will → 原形 V</text>
+        <text x="135" y="118" fill="#f8fafc" font-size="13.5" text-anchor="middle">• 介系詞 in/at/for → V-ing</text>
+        <text x="135" y="146" fill="#f8fafc" font-size="13.5" text-anchor="middle">• want/plan → to V</text>
+        <text x="135" y="172" fill="#f8fafc" font-size="13.5" text-anchor="middle">• enjoy/finish → V-ing</text>
+
+        <!-- Step 2 -->
+        <rect x="272" y="32" width="215" height="156" rx="10" fill="#0f172a" stroke="#fbbf24" stroke-width="2"/>
+        <text x="379" y="58" fill="#fbbf24" font-size="15" font-weight="bold" text-anchor="middle">Step 2：看「時間線索」</text>
+        <text x="379" y="90" fill="#f8fafc" font-size="13.5" text-anchor="middle">• yesterday/ago → 過去式</text>
+        <text x="379" y="118" fill="#f8fafc" font-size="13.5" text-anchor="middle">• at 8 last night → was/were V-ing</text>
+        <text x="379" y="146" fill="#f8fafc" font-size="13.5" text-anchor="middle">• tomorrow/next → will V</text>
+        <text x="379" y="172" fill="#f8fafc" font-size="13.5" text-anchor="middle">• every day → 現在式</text>
+
+        <!-- Step 3 -->
+        <rect x="516" y="32" width="215" height="156" rx="10" fill="#0f172a" stroke="#34d399" stroke-width="2"/>
+        <text x="623" y="58" fill="#34d399" font-size="15" font-weight="bold" text-anchor="middle">Step 3：看「主詞特質」</text>
+        <text x="623" y="90" fill="#f8fafc" font-size="13.5" text-anchor="middle">• V-ing 當主詞 → 單數動詞</text>
+        <text x="623" y="118" fill="#f8fafc" font-size="13.5" text-anchor="middle">• 人花錢/時間 → spend</text>
+        <text x="623" y="146" fill="#f8fafc" font-size="13.5" text-anchor="middle">• 物花錢 → cost</text>
+        <text x="623" y="172" fill="#f8fafc" font-size="13.5" text-anchor="middle">• It 花時間 → take</text>
+      </svg>
+    `,
+    misconceptions: [
+      {
+        myth: "中翻英逐字硬套，忽略英文句子的主詞限制（例如把「去日本花了我五萬元」翻成 Go to Japan spent me NT$50,000.）。",
+        truth: "英文句首動詞要變動名詞（Going to Japan），且「事物當主詞＋花錢」必須用 cost（Going to Japan cost me NT$50,000.）。"
+      },
+      {
+        myth: "在同一個簡單句裡寫出兩個主要動詞（例如：I am want to go. 或 He was went home.）。",
+        truth: "一個簡單句只能有一個主要動詞！be 動詞（am/is/are/was/were）後面不能直接接原形或過去式一般動詞。"
+      }
+    ],
+    lifeExamples: [
+      {
+        tag: "跨域閱讀素養",
+        title: "結合氣候變遷、職涯規劃與綠色旅遊的長文理解",
+        desc: "在段考閱讀測驗中，常出現整合「天氣變化（U1）＋戶外活動安全（U5）＋未來計畫（U6）」的情境短文，掌握時態線索就能精準判斷事件發生的先後順序。"
+      }
+    ],
+    traps: [
+      {
+        title: "綜合陷阱：時態混搭題（過去進行式＋過去簡單式＋未來式）",
+        desc: "題幹前半段用 yesterday，後半段卻出現 tomorrow，考驗學生是否讀完整句。",
+        rule: "做題時務必把每個子句當作獨立時間軸檢查，不可只看句首第一個時間副詞就選答案！"
+      }
+    ],
+    subconcepts: [
+      { id: "rev_s1", name: "R-1 時態與連接詞綜合" },
+      { id: "rev_s2", name: "R-2 動詞形式與花費總檢" }
+    ],
+    questions: [
+      {
+        id: "rev_q1",
+        sub: "rev_s1",
+        q: "While Mom ______ dinner in the kitchen yesterday evening, Dad ______ home from work.",
+        options: ["cooked; was coming", "was cooking; came", "cooks; comes", "was cooking; was coming"],
+        ans: 1,
+        quick: "「正在煮晚餐」是持續長動作（was cooking），「回到家」是瞬間短動作（came）。",
+        detail: "綜合 U2 過去式與 U3 過去進行式：背景持續動作用 was cooking，打斷或插入的短動作 came 用過去簡單式。"
+      },
+      {
+        id: "rev_q2",
+        sub: "rev_s1",
+        q: "It ______ heavily in Taipei yesterday, but it ______ sunny tomorrow.",
+        options: ["was rain; will be", "rained; will be", "rainy; is going to", "rained; will have"],
+        ans: 1,
+        quick: "yesterday 用過去式動詞 rained；tomorrow 接形容詞 sunny 需有 be 動詞（will be）。",
+        detail: "綜合 U1 天氣詞性與 U6 未來式：rain 當動詞過去式為 rained；sunny 是形容詞，未來式須為 will be sunny。"
+      },
+      {
+        id: "rev_q3",
+        sub: "rev_s2",
+        q: "______ on the beach is fun, so we plan ______ surfing in Kenting next weekend.",
+        options: ["Walk; going", "Walking; to go", "To walk; going", "Walking; going"],
+        ans: 1,
+        quick: "動名詞當主詞用 Walking；plan 後接不定詞 to go（go surfing）。",
+        detail: "綜合 U4 動名詞主詞、plan + to V 與 U5 go + V-ing：句首主詞用 Walking，plan 後接 to go。"
+      },
+      {
+        id: "rev_q4",
+        sub: "rev_s2",
+        q: "My sister bought a nice scarf ______ me, and it ______ her NT$600.",
+        options: ["to; spent", "for; cost", "for; paid", "to; took"],
+        ans: 1,
+        quick: "buy + 物 + for + 人；事物 it 當主詞＋花錢用 cost。",
+        detail: "綜合 U1 授與動詞（buy...for...）與 U6 花費動詞（物 + cost + 人 + 金錢）。"
+      }
+    ],
+    videos: [
+      {
+        title: "八年級上學期英文總複習｜四大時態與核心文法一次串聯",
+        channel: "YouTube 國中英語會考衝刺頻道（搜尋直達）",
+        query: "八年級上學期 英文 總複習 文法",
+        think: "觀看前思考：你能用一句話說出「過去簡單式」與「過去進行式」最大的差別嗎？"
+      }
+    ]
+  }
+];
+
+/* ==========================================================================
+   狀態管理與 localStorage 持久化機制
+   ========================================================================== */
+const STORAGE_KEY = "jh_eng_8a_hanlin_v1";
+
+let appState = {
+  currentUnitId: "u1",
+  currentTab: "keypoints",
+  currentSubFilter: "ALL",
+  userAnswers: {},      // { questionId: selectedOptionIndex }
+  submittedUnits: {},   // { unitId: true }
+  wrongNotebook: {},    // { questionId: { unitId, sub, q, options, userAns, ans, quick, detail, timestamp } }
+  watchedVideos: {}     // { "u1_0": true }
+};
+
+function loadState() {
+  try {
+    const raw = localStorage.getItem(STORAGE_KEY);
+    if (raw) {
+      const parsed = JSON.parse(raw);
+      appState = { ...appState, ...parsed };
+    }
+  } catch (e) {
+    console.warn("無法讀取 localStorage:", e);
+  }
+}
+
+function saveState() {
+  try {
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(appState));
+  } catch (e) {
+    console.warn("無法寫入 localStorage:", e);
+  }
+  updateHeaderStats();
+}
+
+function updateHeaderStats() {
+  const answeredCount = Object.keys(appState.userAnswers).length;
+  const totalVideos = CURRICULUM_DATA.reduce((acc, u) => acc + u.videos.length, 0);
+  const watchedCount = Object.keys(appState.watchedVideos).filter(k => appState.watchedVideos[k]).length;
+  const wrongCount = Object.keys(appState.wrongNotebook).length;
+
+  document.getElementById("progressSummary").textContent =
+    `已作答題數：${answeredCount}｜影片進度：${watchedCount}/${totalVideos}`;
+  document.getElementById("nbCountBadge").textContent = wrongCount;
+}
+
+/* ==========================================================================
+   介面渲染邏輯
+   ========================================================================== */
+function getCurrentUnit() {
+  return CURRICULUM_DATA.find(u => u.id === appState.currentUnitId) || CURRICULUM_DATA[0];
+}
+
+function renderUnitNav() {
+  const nav = document.getElementById("unitNav");
+  nav.innerHTML = CURRICULUM_DATA.map(u => `
+    <button class="unit-btn ${u.id === appState.currentUnitId ? "active" : ""}"
+            onclick="selectUnit('${u.id}')">
+      <span class="u-tag">${u.code}</span>
+      <span class="u-title">${u.shortTitle}</span>
+    </button>
+  `).join("");
+}
+
+function renderUnitBanner() {
+  const u = getCurrentUnit();
+  const banner = document.getElementById("unitBanner");
+  banner.innerHTML = `
+    <div>
+      <h2>${u.fullTitle}</h2>
+    </div>
+    <div class="meta-tags">
+      <span class="meta-tag">${u.examTag}</span>
+      <span class="meta-tag issue">${u.issueTag}</span>
+    </div>
+  `;
+}
+
+function renderTabBar() {
+  document.querySelectorAll(".tab-btn").forEach(btn => {
+    btn.classList.toggle("active", btn.dataset.tab === appState.currentTab);
+  });
+}
+
+function renderMainPanel() {
+  const u = getCurrentUnit();
+  const panel = document.getElementById("mainPanel");
+
+  if (appState.currentTab === "keypoints") {
+    panel.innerHTML = `
+      <div class="section-title">📌 學習重點與核心句型</div>
+      <div class="kp-grid">
+        ${u.keypoints.map(kp => `
+          <div class="kp-card">
+            <h4>${kp.title}</h4>
+            <ul>${kp.items.map(item => `<li>${item}</li>`).join("")}</ul>
+          </div>
+        `).join("")}
+      </div>
+      <div class="dialogue-box">
+        <h4>💬 課文核心情境互動對話（微型語境演練）</h4>
+        ${u.dialogue.map(d => `
+          <div class="dialogue-line">
+            <span class="speaker">${d.speaker}:</span>
+            <span>${d.text}</span>
+          </div>
+        `).join("")}
+      </div>
+    `;
+  } else if (appState.currentTab === "misconceptions") {
+    panel.innerHTML = `
+      <div class="section-title">🧠 迷思概念圖象說明（高對比原理圖解）</div>
+      <div class="svg-container">
+        <div style="font-weight:800; color:#38bdf8; margin-bottom:8px;">📊 ${u.svgTitle}</div>
+        ${u.svgContent}
+        <div class="svg-caption">${u.svgCaption}</div>
+      </div>
+      ${u.misconceptions.map(m => `
+        <div class="myth-pair">
+          <div class="myth-box">
+            <span class="box-label" style="color:#b91c1c;">❌ 常見迷思與錯誤直譯</span>
+            <div>${m.myth}</div>
+          </div>
+          <div class="truth-box">
+            <span class="box-label" style="color:#15803d;">✅ 正確文法觀念與解析</span>
+            <div>${m.truth}</div>
+          </div>
+        </div>
+      `).join("")}
+    `;
+  } else if (appState.currentTab === "life") {
+    panel.innerHTML = `
+      <div class="section-title">🌏 生活例子與跨領域素養連結</div>
+      <div class="life-list">
+        ${u.lifeExamples.map(ex => `
+          <div class="life-card">
+            <span class="tag">${ex.tag}</span>
+            <h4>${ex.title}</h4>
+            <p style="font-size:0.93rem; color:#334155;">${ex.desc}</p>
+          </div>
+        `).join("")}
+      </div>
+    `;
+  } else if (appState.currentTab === "traps") {
+    panel.innerHTML = `
+      <div class="section-title">⚠️ 段考高頻易錯類型與解題關鍵</div>
+      ${u.traps.map(t => `
+        <div class="trap-card">
+          <h4>${t.title}</h4>
+          <p style="font-size:0.93rem;">${t.desc}</p>
+          <div class="key-rule">🔑 解題金鑰：${t.rule}</div>
+        </div>
+      `).join("")}
+    `;
+  } else if (appState.currentTab === "quiz") {
+    renderQuizTab(u, panel);
+  } else if (appState.currentTab === "videos") {
+    panel.innerHTML = `
+      <div class="section-title">🎬 相關教學影片與看片前思考</div>
+      <p style="font-size:0.88rem; color:var(--text-muted); margin-bottom:14px;">
+        點擊「前往 YouTube 搜尋精選教學」可直達對應主題教學影片（避免單一網址失效），看完後請勾選進度框自動存檔。
+      </p>
+      <div class="video-grid">
+        ${u.videos.map((v, idx) => {
+          const vidKey = `${u.id}_${idx}`;
+          const isWatched = !!appState.watchedVideos[vidKey];
+          const ytUrl = `https://www.youtube.com/results?search_query=${encodeURIComponent(v.query)}`;
+          return `
+            <div class="video-card ${isWatched ? "watched" : ""}">
+              <div>
+                <span class="channel-tag">${v.channel}</span>
+                <h4 style="font-size:1rem; margin-bottom:8px;">${v.title}</h4>
+                <div class="think-box">
+                  <strong>💡 看片前思考題：</strong><br/>${v.think}
+                </div>
+              </div>
+              <div class="video-footer">
+                <a class="btn-yt" href="${ytUrl}" target="_blank" rel="noopener noreferrer">
+                  ▶ 開啟教學影片搜尋
+                </a>
+                <label class="watch-check">
+                  <input type="checkbox" ${isWatched ? "checked" : ""}
+                         onchange="toggleVideoWatch('${vidKey}', this.checked)" />
+                  ${isWatched ? "✅ 已完成觀看" : "標記為已觀看"}
+                </label>
+              </div>
+            </div>
+          `;
+        }).join("")}
+      </div>
+    `;
+  }
+}
+
+/* ==========================================================================
+   第三層（子概念單選題庫）與錯題診斷室
+   ========================================================================== */
+function renderQuizTab(u, panel) {
+  const filteredQuestions = appState.currentSubFilter === "ALL"
+    ? u.questions
+    : u.questions.filter(q => q.sub === appState.currentSubFilter);
+
+  const filterKey = `${u.id}_${appState.currentSubFilter}`;
+  const isSubmitted = !!appState.submittedUnits[filterKey];
+
+  let correctCount = 0;
+  let wrongList = [];
+
+  if (isSubmitted) {
+    filteredQuestions.forEach(q => {
+      const userChoice = appState.userAnswers[q.id];
+      if (userChoice === q.ans) {
+        correctCount++;
+      } else {
+        wrongList.push(q);
+      }
+    });
+  }
+
+  const subNameMap = {};
+  u.subconcepts.forEach(s => subNameMap[s.id] = s.name);
+
+  panel.innerHTML = `
+    <div class="section-title">📝 第三層：子概念單選題庫與即時診斷</div>
+    <div class="subconcept-bar">
+      <button class="sub-btn ${appState.currentSubFilter === "ALL" ? "active" : ""}"
+              onclick="selectSubFilter('ALL')">
+        全部總測驗（${u.questions.length} 題）
+      </button>
+      ${u.subconcepts.map(s => {
+        const count = u.questions.filter(q => q.sub === s.id).length;
+        return `
+          <button class="sub-btn ${appState.currentSubFilter === s.id ? "active" : ""}"
+                  onclick="selectSubFilter('${s.id}')">
+            ${s.name}（${count} 題）
+          </button>
+        `;
+      }).join("")}
+    </div>
+
+    <div id="quizList">
+      ${filteredQuestions.map((q, index) => {
+        const userChoice = appState.userAnswers[q.id];
+        return `
+          <div class="quiz-item">
+            <div class="quiz-q-header">
+              <div class="quiz-q-text">Q${index + 1}. ${q.q}</div>
+              <span class="quiz-sub-tag">${subNameMap[q.sub] || ""}</span>
+            </div>
+            <div class="options-list">
+              ${q.options.map((opt, optIdx) => {
+                let extraClass = "";
+                if (isSubmitted) {
+                  if (optIdx === q.ans) extraClass = "correct-opt";
+                  else if (userChoice === optIdx && userChoice !== q.ans) extraClass = "wrong-opt";
+                }
+                const letter = ["(A)", "(B)", "(C)", "(D)"][optIdx];
+                return `
+                  <label class="option-label ${extraClass}">
+                    <input type="radio" name="q_${q.id}" value="${optIdx}"
+                           ${userChoice === optIdx ? "checked" : ""}
+                           onchange="recordAnswer('${q.id}', ${optIdx})" />
+                    <span><strong>${letter}</strong> ${opt}</span>
+                  </label>
+                `;
+              }).join("")}
+            </div>
+          </div>
+        `;
+      }).join("")}
+    </div>
+
+    <div class="quiz-actions">
+      <button class="btn-primary" onclick="submitQuiz()">✅ 送出批改並啟動錯題診斷</button>
+      <button class="btn-secondary" onclick="resetCurrentQuiz()">🔄 重新作答本區題目</button>
+    </div>
+
+    ${isSubmitted ? `
+      <div class="score-banner">
+        🎯 批改結果：答對 ${correctCount} / ${filteredQuestions.length} 題
+        （得分率：${Math.round((correctCount / filteredQuestions.length) * 100)}%）
+        ${wrongList.length === 0 ? " — 太棒了！本區概念全部精熟通關！" : " — 請檢視下方「錯題診斷室」強化弱點！"}
+      </div>
+    ` : ""}
+
+    ${isSubmitted && wrongList.length > 0 ? `
+      <div class="diagnosis-room">
+        <h3>🩺 錯題診斷室（已自動收錄至全局錯題本）</h3>
+        ${wrongList.map((wq, i) => {
+          const uChoice = appState.userAnswers[wq.id];
+          const letters = ["(A)", "(B)", "(C)", "(D)"];
+          const userText = uChoice !== undefined
+            ? `${letters[uChoice]} ${wq.options[uChoice]}`
+            : "（未作答）";
+          const rightText = `${letters[wq.ans]} ${wq.options[wq.ans]}`;
+          return `
+            <div class="diag-card">
+              <div style="font-weight:800; margin-bottom:6px;">錯題 ${i + 1}：${wq.q}</div>
+              <div class="diag-compare">
+                <div class="diag-wrong">❌ 你的選擇：${userText}</div>
+                <div class="diag-right">✅ 正確答案：${rightText}</div>
+              </div>
+              <div class="diag-quick"><strong>⚡ 簡化說明（一句話秒懂）：</strong>${wq.quick}</div>
+              <div class="diag-detail"><strong>📖 詳細解析（完整原理推導）：</strong>${wq.detail}</div>
+            </div>
+          `;
+        }).join("")}
+      </div>
+    ` : ""}
+  `;
+}
+
+/* ==========================================================================
+   互動事件處理
+   ========================================================================== */
+function selectUnit(unitId) {
+  appState.currentUnitId = unitId;
+  appState.currentSubFilter = "ALL";
+  saveState();
+  renderUnitNav();
+  renderUnitBanner();
+  renderTabBar();
+  renderMainPanel();
+}
+
+function switchTab(tabName) {
+  appState.currentTab = tabName;
+  saveState();
+  renderTabBar();
+  renderMainPanel();
+}
+
+function selectSubFilter(subId) {
+  appState.currentSubFilter = subId;
+  saveState();
+  renderMainPanel();
+}
+
+function recordAnswer(questionId, optionIdx) {
+  appState.userAnswers[questionId] = optionIdx;
+  saveState();
+}
+
+function submitQuiz() {
+  const u = getCurrentUnit();
+  const filteredQuestions = appState.currentSubFilter === "ALL"
+    ? u.questions
+    : u.questions.filter(q => q.sub === appState.currentSubFilter);
+
+  const filterKey = `${u.id}_${appState.currentSubFilter}`;
+  appState.submittedUnits[filterKey] = true;
+
+  const subNameMap = {};
+  u.subconcepts.forEach(s => subNameMap[s.id] = s.name);
+
+  filteredQuestions.forEach(q => {
+    const userChoice = appState.userAnswers[q.id];
+    if (userChoice !== q.ans) {
+      appState.wrongNotebook[q.id] = {
+        questionId: q.id,
+        unitId: u.id,
+        unitCode: u.code,
+        subId: q.sub,
+        subName: subNameMap[q.sub] || "",
+        q: q.q,
+        options: q.options,
+        userAns: userChoice,
+        ans: q.ans,
+        quick: q.quick,
+        detail: q.detail
+      };
+    } else {
+      // 若本次答對，自動從錯題本移除（代表已訂正精熟）
+      if (appState.wrongNotebook[q.id]) {
+        delete appState.wrongNotebook[q.id];
+      }
+    }
+  });
+
+  saveState();
+  renderMainPanel();
+}
+
+function resetCurrentQuiz() {
+  const u = getCurrentUnit();
+  const filteredQuestions = appState.currentSubFilter === "ALL"
+    ? u.questions
+    : u.questions.filter(q => q.sub === appState.currentSubFilter);
+
+  filteredQuestions.forEach(q => {
+    delete appState.userAnswers[q.id];
+  });
+
+  const filterKey = `${u.id}_${appState.currentSubFilter}`;
+  delete appState.submittedUnits[filterKey];
+
+  saveState();
+  renderMainPanel();
+}
+
+function toggleVideoWatch(vidKey, checked) {
+  appState.watchedVideos[vidKey] = checked;
+  saveState();
+  renderMainPanel();
+}
+
+/* ==========================================================================
+   全局錯題本 Modal 與「一鍵重練該子概念」
+   ========================================================================== */
+function openNotebook() {
+  const modal = document.getElementById("nbModal");
+  const body = document.getElementById("nbBody");
+  const entries = Object.values(appState.wrongNotebook);
+  const letters = ["(A)", "(B)", "(C)", "(D)"];
+
+  if (entries.length === 0) {
+    body.innerHTML = `
+      <div style="text-align:center; padding:36px 16px; color:#475569;">
+        <div style="font-size:2.4rem; margin-bottom:8px;">🎉</div>
+        <h3>目前全局錯題本沒有任何待訂正題目！</h3>
+        <p style="font-size:0.9rem; margin-top:6px;">前往各單元的「5. 概念檢核題」進行練習，答錯的題目會自動收錄至此。</p>
+      </div>
+    `;
+  } else {
+    body.innerHTML = `
+      <p style="font-size:0.9rem; color:#475569; margin-bottom:14px;">
+        共累計 <strong>${entries.length}</strong> 題待精熟錯題。點擊「🎯 一鍵重練該子概念」可直接跳轉至該小節題庫重新挑戰，答對後將自動移出錯題本。
+      </p>
+      ${entries.map(item => {
+        const userText = item.userAns !== undefined
+          ? `${letters[item.userAns]} ${item.options[item.userAns]}`
+          : "（未作答）";
+        const rightText = `${letters[item.ans]} ${item.options[item.ans]}`;
+        return `
+          <div class="nb-card">
+            <div class="nb-top">
+              <span class="meta-tag">${item.unitCode}｜${item.subName}</span>
+            </div>
+            <div style="font-weight:800; margin-bottom:8px;">${item.q}</div>
+            <div class="diag-compare">
+              <div class="diag-wrong">❌ 你的紀錄：${userText}</div>
+              <div class="diag-right">✅ 正確答案：${rightText}</div>
+            </div>
+            <div class="diag-quick"><strong>⚡ 一句話秒懂：</strong>${item.quick}</div>
+            <div class="diag-detail"><strong>📖 完整原理：</strong>${item.detail}</div>
+            <div class="nb-actions">
+              <button class="btn-retry-sub" onclick="jumpToSubconcept('${item.unitId}', '${item.subId}')">
+                🎯 一鍵重練該子概念
+              </button>
+              <button class="btn-remove-nb" onclick="removeWrongItem('${item.questionId}')">
+                ✓ 標記已懂並移除
+              </button>
+            </div>
+          </div>
+        `;
+      }).join("")}
+    `;
+  }
+
+  modal.classList.add("open");
+}
+
+function closeNotebook() {
+  document.getElementById("nbModal").classList.remove("open");
+}
+
+function jumpToSubconcept(unitId, subId) {
+  closeNotebook();
+  appState.currentUnitId = unitId;
+  appState.currentTab = "quiz";
+  appState.currentSubFilter = subId;
+
+  // 清除該子概念先前的作答狀態以便直接重練
+  const targetUnit = CURRICULUM_DATA.find(u => u.id === unitId);
+  if (targetUnit) {
+    targetUnit.questions
+      .filter(q => q.sub === subId)
+      .forEach(q => delete appState.userAnswers[q.id]);
+  }
+  delete appState.submittedUnits[`${unitId}_${subId}`];
+
+  saveState();
+  renderUnitNav();
+  renderUnitBanner();
+  renderTabBar();
+  renderMainPanel();
+}
+
+function removeWrongItem(questionId) {
+  delete appState.wrongNotebook[questionId];
+  saveState();
+  openNotebook();
+}
+
+// 點擊背景關閉 Modal
+document.getElementById("nbModal").addEventListener("click", function(e) {
+  if (e.target === this) closeNotebook();
+});
+
+// 初始化啟動
+loadState();
+updateHeaderStats();
+renderUnitNav();
+renderUnitBanner();
+renderTabBar();
+renderMainPanel();
+</script>
+
+</body>
+</html>
